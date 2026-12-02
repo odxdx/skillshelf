@@ -1,45 +1,38 @@
 import { useEffect, useMemo, useState } from 'react'
 import { fetchedAt, installCommand, rank, skills, source, type Skill } from './match'
+import { Explorer } from './Explorer'
+import { Logo } from './Logo'
+import { useCopy } from './useCopy'
 
-type Tab = 'find' | 'build'
+type Tab = 'find' | 'github' | 'build'
+const TABS: Tab[] = ['find', 'github', 'build']
+const tabFromHash = (): Tab => (TABS.find((t) => `#${t}` === location.hash) ?? 'find')
 const IDEAS = ['make a slide deck from my notes', 'fill in a PDF form', 'build a landing page that looks designed', 'test my web app in a browser', 'write an MCP server', 'an Excel budget with formulas']
 
-function useCopy() {
-  const [copied, setCopied] = useState<string | null>(null)
-  const copy = async (text: string, id: string) => {
-    try {
-      await navigator.clipboard.writeText(text)
-      setCopied(id)
-      setTimeout(() => setCopied((c) => (c === id ? null : c)), 1800)
-    } catch {
-      window.prompt('Copy this:', text)
-    }
-  }
-  return { copied, copy }
-}
 
 export default function App() {
-  const [tab, setTab] = useState<Tab>(() => (location.hash === '#build' ? 'build' : 'find'))
+  const [tab, setTab] = useState<Tab>(tabFromHash)
   const [draftDescription, setDraftDescription] = useState('')
 
   useEffect(() => {
-    history.replaceState(null, '', tab === 'build' ? '#build' : '#find')
+    history.replaceState(null, "", `${location.pathname}${location.search}#${tab}`)
   }, [tab])
 
   return (
     <div className="page">
       <header className="top">
-        <span className="brand">
-          <span className="brand-mark" aria-hidden="true">
-            <i />
-            <i />
-            <i />
+        <a className="brand" href="/" aria-label="Skillshelf home">
+          <Logo />
+          <span>
+            Skill<b>shelf</b>
           </span>
-          Skillshelf
-        </span>
+        </a>
         <nav className="tabs" role="tablist" aria-label="Tools">
           <button role="tab" aria-selected={tab === 'find'} onClick={() => setTab('find')}>
-            Find a skill
+            Official skills
+          </button>
+          <button role="tab" aria-selected={tab === 'github'} onClick={() => setTab('github')}>
+            Browse GitHub
           </button>
           <button role="tab" aria-selected={tab === 'build'} onClick={() => setTab('build')}>
             Write your own
@@ -47,7 +40,9 @@ export default function App() {
         </nav>
       </header>
 
-      {tab === 'find' ? (
+      {tab === 'github' ? (
+        <Explorer />
+      ) : tab === 'find' ? (
         <Finder
           onBuild={(desc) => {
             setDraftDescription(desc)
@@ -64,7 +59,7 @@ export default function App() {
           <a href={`https://github.com/${source}`} target="_blank" rel="noreferrer">
             {source}
           </a>{' '}
-          repository, refreshed on every deploy (last: {new Date(fetchedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}).
+          repository and from public GitHub repos tagged claude-skills, refreshed on every deploy (last: {new Date(fetchedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}).
           Not affiliated with Anthropic.
         </p>
         <p>

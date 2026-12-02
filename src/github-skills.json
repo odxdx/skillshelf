@@ -1,0 +1,1950 @@
+{
+  "fetchedAt": "2026-12-02T19:04:59.805Z",
+  "topics": [
+    {
+      "id": "frontend",
+      "order": 0,
+      "label": "Frontend",
+      "total": 545,
+      "repos": [
+        {
+          "repo": "glitternetwork/pinme",
+          "url": "https://github.com/glitternetwork/pinme",
+          "description": "Deploy Your Frontend in a Single Command. Claude Code Skills supported.",
+          "stars": 3765,
+          "updatedAt": "2026-09-12T05:23:49Z",
+          "license": "MIT",
+          "marketplace": false,
+          "skillCount": 7,
+          "skills": [
+            {
+              "name": "pinme-auth",
+              "description": "Use when a PinMe project (Worker TypeScript) needs to integrate user authentication — creating email/password users, verifying id_tokens, querying user info, or listing users via Identity Platform auth proxy APIs.",
+              "url": "https://github.com/glitternetwork/pinme/blob/main/skills/pinme-auth/SKILL.md"
+            },
+            {
+              "name": "pinme-email",
+              "description": "Use this skill when a PinMe project (Worker TypeScript) needs to integrate email sending (send_email). Guides AI to generate correct Worker TS code.",
+              "url": "https://github.com/glitternetwork/pinme/blob/main/skills/pinme-email/SKILL.md"
+            },
+            {
+              "name": "pinme-llm",
+              "description": "Use this skill when a PinMe project (Worker TypeScript) needs to call OpenRouter-backed LLM APIs, including models, chat/completions, streaming, or OpenRouter web search. Guides AI to generate correct Worker TS code.",
+              "url": "https://github.com/glitternetwork/pinme/blob/main/skills/pinme-llm/SKILL.md"
+            },
+            {
+              "name": "pinme-r2",
+              "description": "Use when a PinMe Cloudflare Worker needs R2 object storage, including secure file or image upload, streaming download, metadata lookup, deletion, listing, Range requests, or R2+D1 coordination. Guides AI to use PinMe's automatically injected env.R2 binding without R2 credentials or manual Wrangler configuration.",
+              "url": "https://github.com/glitternetwork/pinme/blob/main/skills/pinme-r2/SKILL.md"
+            },
+            {
+              "name": "pinme-share",
+              "description": "Use this skill when the user wants to share, publish, or upload a static result through PinMe, especially by generating a static HTML share page for a PinMe project link, deployed full-stack app, Codex conversation summary, report, file, demo, or any 分享/发布/上传分享页 request that should end with `pinme upload`.",
+              "url": "https://github.com/glitternetwork/pinme/blob/main/skills/pinme-share/SKILL.md"
+            },
+            {
+              "name": "pinme-uniwebpay",
+              "description": "Use when generating, modifying, or reviewing PinMe Worker (Cloudflare Worker TypeScript) code that accepts payments through UniwebPay — payment links, products/prices, checkout sessions, payment status reads, refunds, subscriptions, or handling UniwebPay webhooks with @uniwebpay/sdk in a PinMe project.",
+              "url": "https://github.com/glitternetwork/pinme/blob/main/skills/pinme-uniwebpay/SKILL.md"
+            },
+            {
+              "name": "pinme",
+              "description": "Use this skill when the user mentions \"pinme\", or needs to upload files, store to IPFS, create/publish/deploy websites or full-stack services (including frontend pages, backend APIs, database storage, email sending, etc.), or any feature requiring backend database/server support.",
+              "url": "https://github.com/glitternetwork/pinme/blob/main/skills/pinme/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "juliobsz/skills",
+          "url": "https://github.com/juliobsz/skills",
+          "description": "An agent skill that builds award-caliber websites from one line",
+          "stars": 1680,
+          "updatedAt": "2026-11-30T03:52:49Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 2,
+          "skills": [
+            {
+              "name": "awwwards",
+              "description": "Build award-caliber websites from a one-line prompt such as \"make me a portfolio, my name is Ana\". Uses the bar of sites that win Awwwards Site of the Day as a quality standard. Covers concept, art direction, typography, motion choreography, WebGL, page transitions, real content, SEO, accessibility and performance, then visual QA in a browser. Next.js by default, Astro for animation-heavy static showcases, or the stack the project already uses. Use for portfolios, studio or agency sites, personal sites, product or brand launches, landing pages that must impress, and any request for an award-wi",
+              "url": "https://github.com/juliobsz/skills/blob/main/awwwards/SKILL.md"
+            },
+            {
+              "name": "jury",
+              "description": "Score any website the way an Awwwards jury would, from evidence alone. Screenshots every page type on desktop, a throttled phone and reduced motion, measures LCP, CLS, FPS, axe, keyboard focus and hover feedback, audits SEO and metadata, then a fresh critic that never sees the code scores Design, Usability, Creativity, Content and the six developer areas, with a ranked fix list. Use when someone asks to review, critique, score, rate or roast a website, portfolio or landing page, asks whether a site is good enough for Awwwards or Site of the Day, or wants design QA of a live URL or a local buil",
+              "url": "https://github.com/juliobsz/skills/blob/main/jury/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "haidrrrry/claude-remotion-skill",
+          "url": "https://github.com/haidrrrry/claude-remotion-skill",
+          "description": "Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound design — from one prompt.",
+          "stars": 1513,
+          "updatedAt": "2026-08-12T21:05:03Z",
+          "license": "MIT",
+          "marketplace": false,
+          "skillCount": 1,
+          "skills": [
+            {
+              "name": "remotion-motion-graphics",
+              "description": "Create and edit professional motion graphics videos with Remotion (React-based video). Use this skill EVERY time the user wants to create a video, edit a video, animate something, build an intro/outro/logo animation, make a Reel/Short/promo/launch video, add text animations or captions to footage, composite images and B-roll into a video, or mentions Remotion, motion graphics, video rendering, or \"make this video look better/less generic\". Also trigger when editing an existing Remotion project or when the user complains their video looks basic, generic, or amateur — this skill contains the exa",
+              "url": "https://github.com/haidrrrry/claude-remotion-skill/blob/main/remotion-motion-graphics/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "hoangsonww/Claude-Code-Agent-Monitor",
+          "url": "https://github.com/hoangsonww/Claude-Code-Agent-Monitor",
+          "description": "🚀 A real-time monitoring dashboard for Claude Code & Codex, built with SQLite3, Node.js, Express, React, Vite, TailwindCSS, & WebSockets. It tracks sessions, agent activity, tool usage, and subagent orchestration, providing live analytics, a Kanban status board, status notifications, a cute buddy, & an interactive web UI/MacOS/Windows native app.",
+          "stars": 1229,
+          "updatedAt": "2026-11-29T18:20:36Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 86,
+          "skills": [
+            {
+              "name": "i18n-parity",
+              "description": "MANDATORY for every coding agent and contributor touching localized content — keep all five localization surfaces (dashboard UI keys, wiki page, full mirrored guides, locale-aware formatting, language switchers) in parity across every supported language. Use automatically (without being asked) whenever you add or change user-visible UI copy, add an i18n key, edit README-EN.md or a localized guide, edit wiki/index.html, or add a language surface.",
+              "url": "https://github.com/hoangsonww/Claude-Code-Agent-Monitor/blob/master/.agents/skills/i18n-parity/SKILL.md"
+            },
+            {
+              "name": "release-guard",
+              "description": "Run release-readiness checks for this repository. Use when validating docs, scripts, verification coverage, and operational safety before merge or release.",
+              "url": "https://github.com/hoangsonww/Claude-Code-Agent-Monitor/blob/master/.agents/skills/release-guard/SKILL.md"
+            },
+            {
+              "name": "repo-onboarding",
+              "description": "Understand this repository quickly before making changes. Use for architecture discovery, ownership mapping, command selection, and initial implementation planning.",
+              "url": "https://github.com/hoangsonww/Claude-Code-Agent-Monitor/blob/master/.agents/skills/repo-onboarding/SKILL.md"
+            },
+            {
+              "name": "version-release",
+              "description": "Choose and apply the correct semantic version bump for this repository. Use for every user-visible release, before merge when a change set should ship as patch, minor, or major, and whenever package/plugin/desktop version metadata must stay synchronized.",
+              "url": "https://github.com/hoangsonww/Claude-Code-Agent-Monitor/blob/master/.agents/skills/version-release/SKILL.md"
+            },
+            {
+              "name": "debug-live-issue",
+              "description": "Debug production-like issues in this repository with disciplined evidence gathering. Use when fixing failing workflows, regressions, flaky behavior, or data inconsistencies across hooks, API, DB, websocket, and UI.",
+              "url": "https://github.com/hoangsonww/Claude-Code-Agent-Monitor/blob/master/.claude/skills/debug-live-issue/SKILL.md"
+            },
+            {
+              "name": "file-headers",
+              "description": "MANDATORY for every coding agent (Claude Code, Codex, or any other) on every change-set — every applicable source file the agent creates or updates MUST start with the project's copyright/authorship header (file overview + exact author line). Use automatically whenever writing a new file or editing an existing one; do not wait to be asked. Covers JS/TS/TSX/CJS/MJS, Python, shell, and CSS. Includes the audit script to verify repo-wide compliance.",
+              "url": "https://github.com/hoangsonww/Claude-Code-Agent-Monitor/blob/master/.claude/skills/file-headers/SKILL.md"
+            },
+            {
+              "name": "i18n-parity",
+              "description": "MANDATORY for every coding agent and contributor touching localized content — keep all five localization surfaces (dashboard UI keys, wiki page, full mirrored guides, locale-aware formatting, language switchers) in parity across every supported language. Use automatically (without being asked) whenever you add or change user-visible UI copy, add an i18n key, edit README-EN.md or a localized guide, edit wiki/index.html, or add a language surface.",
+              "url": "https://github.com/hoangsonww/Claude-Code-Agent-Monitor/blob/master/.claude/skills/i18n-parity/SKILL.md"
+            },
+            {
+              "name": "mcp-operations",
+              "description": "Operate and maintain the local MCP server for this project. Use when creating MCP host config, troubleshooting tool connectivity, modifying tool domains, or adjusting safety policy flags.",
+              "url": "https://github.com/hoangsonww/Claude-Code-Agent-Monitor/blob/master/.claude/skills/mcp-operations/SKILL.md"
+            },
+            {
+              "name": "push-to-forked-pr",
+              "description": "Push the current working tree directly to a GitHub PR whose head lives on a **fork**, without creating a new branch and without pushing to `origin` (which is usually the upstream). Invoke when the user says things like \"push straight to PR #N\", \"push to the forked PR\", \"update PR from fork\", \"push these changes to #N directly\", \"commit and push to the PR\" — *especially* when they emphasise not creating a new branch or not pushing into the upstream repo. Use this **instead of** plain `git push origin` whenever the PR head repo differs from the local `origin` repo.",
+              "url": "https://github.com/hoangsonww/Claude-Code-Agent-Monitor/blob/master/.claude/skills/push-to-forked-pr/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "jezweb/claude-skills",
+          "url": "https://github.com/jezweb/claude-skills",
+          "description": "Skills for Claude Code CLI such as full stack dev Cloudflare, React, Tailwind v4, and AI integrations.",
+          "stars": 1135,
+          "updatedAt": "2026-10-09T11:36:46Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 63,
+          "skills": [
+            {
+              "name": "cloudflare-api",
+              "description": "Hit the Cloudflare REST API directly for operations that wrangler and MCP can't handle well. Bulk DNS, custom hostnames, email routing, cache purge, WAF rules, redirect rules, zone settings, Worker routes, D1 cross-database queries, R2 bulk operations, KV bulk read/write, Vectorize queries, Queues, and fleet-wide resource audits. Produces curl commands or scripts. Triggers: 'cloudflare api', 'bulk dns', 'custom hostname', 'email routing', 'cache purge', 'waf rule', 'd1 query', 'r2 bucket', 'kv bulk', 'vectorize query', 'audit resources', 'fleet operation'.",
+              "url": "https://github.com/jezweb/claude-skills/blob/main/archive/plugins/cloudflare/skills/cloudflare-api/SKILL.md"
+            },
+            {
+              "name": "cloudflare-worker-builder",
+              "description": "Scaffold and deploy Cloudflare Workers with Hono routing, Vite plugin, and Static Assets. Describe project, scaffold structure, configure bindings, deploy. Use whenever the user wants to create a Worker project, set up Hono on Cloudflare, configure D1 / R2 / KV / Queues bindings, or troubleshoot Worker export syntax, API route conflicts, HMR issues, or deployment failures.",
+              "url": "https://github.com/jezweb/claude-skills/blob/main/archive/plugins/cloudflare/skills/cloudflare-worker-builder/SKILL.md"
+            },
+            {
+              "name": "d1-drizzle-schema",
+              "description": "Generate Drizzle ORM schemas for Cloudflare D1 databases with correct D1-specific patterns. Produces schema files, migration commands, type exports, and DATABASE_SCHEMA.md documentation. Handles D1 quirks: foreign keys always enforced, no native BOOLEAN/DATETIME types, 100 bound parameter limit, JSON stored as TEXT. Use when creating a new database, adding tables, or scaffolding a D1 data layer.",
+              "url": "https://github.com/jezweb/claude-skills/blob/main/archive/plugins/cloudflare/skills/d1-drizzle-schema/SKILL.md"
+            },
+            {
+              "name": "d1-migration",
+              "description": "Cloudflare D1 migration workflow: generate with Drizzle, inspect SQL for gotchas, apply to local and remote, fix stuck migrations, handle partial failures. Use when running migrations, fixing migration errors, or setting up D1 schemas.",
+              "url": "https://github.com/jezweb/claude-skills/blob/main/archive/plugins/cloudflare/skills/d1-migration/SKILL.md"
+            },
+            {
+              "name": "db-seed",
+              "description": "Generate database seed scripts with realistic sample data. Reads Drizzle schemas or SQL migrations, respects foreign key ordering, produces idempotent TypeScript or SQL seed files. Handles D1 batch limits, unique constraints, and domain-appropriate data. Use when populating dev/demo/test databases. Triggers: 'seed database', 'seed data', 'sample data', 'populate database', 'db seed', 'test data', 'demo data', 'generate fixtures'.",
+              "url": "https://github.com/jezweb/claude-skills/blob/main/archive/plugins/cloudflare/skills/db-seed/SKILL.md"
+            },
+            {
+              "name": "hono-api-scaffolder",
+              "description": "Scaffold Hono API routes for Cloudflare Workers. Produces route files, middleware, typed bindings, Zod validation, error handling, and API_ENDPOINTS.md documentation. Use after a project is set up with cloudflare-worker-builder or vite-flare-starter, when you need to add API routes, create endpoints, or generate API documentation.",
+              "url": "https://github.com/jezweb/claude-skills/blob/main/archive/plugins/cloudflare/skills/hono-api-scaffolder/SKILL.md"
+            },
+            {
+              "name": "tanstack-start",
+              "description": "Build a full-stack TanStack Start app on Cloudflare Workers from scratch — SSR, file-based routing, server functions, D1+Drizzle, better-auth, Tailwind v4+shadcn/ui. Use whenever the user mentions TanStack Start, asks to scaffold a full-stack Cloudflare app with SSR, wants an SSR dashboard, or asks for a React 19 + Cloudflare Workers app with file-based routing and server functions — even if they don't name TanStack Start specifically. No template repo — Claude generates every file fresh per project.",
+              "url": "https://github.com/jezweb/claude-skills/blob/main/archive/plugins/cloudflare/skills/tanstack-start/SKILL.md"
+            },
+            {
+              "name": "vite-flare-starter",
+              "description": "Scaffold a full-stack Cloudflare app from the vite-flare-starter template — React 19 + Hono + D1+Drizzle + better-auth + Tailwind v4+shadcn/ui + TanStack Query + R2 + Workers AI. Run setup.sh to clone, configure, and deploy. Use whenever the user wants a batteries-included Cloudflare full-stack app, vite-flare-starter scaffold, or a React + Cloudflare app with auth + database + Workers AI ready to go.",
+              "url": "https://github.com/jezweb/claude-skills/blob/main/plugins/cloudflare/skills/vite-flare-starter/SKILL.md"
+            },
+            {
+              "name": "color-palette",
+              "description": "Generate complete, accessible colour palettes from a single brand hex. Produces 11-shade scale (50-950), semantic tokens, dark mode variants, Tailwind v4 CSS output, WCAG contrast checks. Use whenever the user supplies a brand hex and asks for a palette, mentions setting up a design system, wants Tailwind theme colours from a brand colour, or asks to check colour accessibility / contrast.",
+              "url": "https://github.com/jezweb/claude-skills/blob/main/plugins/design-assets/skills/color-palette/SKILL.md"
+            },
+            {
+              "name": "favicon-gen",
+              "description": "Generate custom favicons from logos, text, or brand colours. Produces favicon.svg, favicon.ico, apple-touch-icon.png, icon-192/512.png, and web manifest. Use whenever the user wants a favicon, mentions replacing a CMS default favicon, converting a logo into a favicon, creating branded initials icons, or troubleshooting favicon not displaying / iOS black square / missing manifest.",
+              "url": "https://github.com/jezweb/claude-skills/blob/main/plugins/design-assets/skills/favicon-gen/SKILL.md"
+            },
+            {
+              "name": "icon-set-generator",
+              "description": "Generate cohesive, project-specific SVG icon sets for websites and applications. Use this skill whenever the user needs custom icons, an icon set for a website or app, icons for a client project, or mentions needing SVG icons that look consistent together. Also trigger when the user describes a project and icons would naturally be part of the deliverable — e.g. 'I'm building a site for a plumber' implies they'll need service icons. Trigger on: 'icons for', 'icon set', 'custom icons', 'SVG icons', 'make me icons', 'I need icons', 'website icons', 'project icons', or any request for consistent v",
+              "url": "https://github.com/jezweb/claude-skills/blob/main/plugins/design-assets/skills/icon-set-generator/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "superdesigndev/superdesign-skill",
+          "url": "https://github.com/superdesigndev/superdesign-skill",
+          "description": "The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: npx skills add superdesigndev/superdesign-skill. Powered by superdesign.dev",
+          "stars": 1113,
+          "updatedAt": "2026-08-21T05:23:23Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 1,
+          "skills": [
+            {
+              "name": "superdesign",
+              "description": "Design or redesign frontend UI, presentations, and graphics on the Superdesign canvas with a choice of leading AI models. Use whenever the user wants to design a page, feature, flow, slide deck, or brand-new product; improve or reproduce existing UI; compare design results across top models; explore visual variants; set or extract a design system; build reusable components or multi-page flows; create presentations; or create posters and marketing graphics, even if they never say the word 'design tool'. Also supports generating supporting image or video assets when a design needs them.",
+              "url": "https://github.com/superdesigndev/superdesign-skill/blob/main/skills/superdesign/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "bitjaru/styleseed",
+          "url": "https://github.com/bitjaru/styleseed",
+          "description": "Open-source design-method engine for Claude Code, Codex & Cursor. One agent skill with 22 internal workflows for fixed design judgment, multiple grammars, semantic palettes, reference compilation, and evidence-verified UI. MIT.",
+          "stars": 1077,
+          "updatedAt": "2026-12-01T00:30:30Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 3,
+          "skills": [
+            {
+              "name": "styleseed",
+              "description": "Build, improve, or inspect UI with StyleSeed. Preserves project design choices and routes setup, layout, tokens, review, rendered verification, and updates through one entry point.",
+              "url": "https://github.com/bitjaru/styleseed/blob/main/engine/.claude/skills/styleseed/SKILL.md"
+            },
+            {
+              "name": "styleseed",
+              "description": "Build, improve, or inspect UI with StyleSeed. Preserves project design choices and routes setup, layout, tokens, review, rendered verification, and updates through one entry point.",
+              "url": "https://github.com/bitjaru/styleseed/blob/main/skills/styleseed/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "AThevon/genjutsu",
+          "url": "https://github.com/AThevon/genjutsu",
+          "description": "Creative coding skills for Claude Code, claude.ai and Cowork. Motion, micro-interactions and design systems across Web (GSAP, Motion, Three.js, CSS), Android (Jetpack Compose) and Apple (SwiftUI). Proposes an interaction thesis you approve before it writes any code. Anti-AI-slop.",
+          "stars": 924,
+          "updatedAt": "2026-11-16T01:50:46Z",
+          "license": null,
+          "marketplace": true,
+          "skillCount": 20,
+          "skills": [
+            {
+              "name": "canvas-generative",
+              "description": "Algorithmic and generative art with Canvas 2D - particles, flow fields, noise, fractals, L-systems.",
+              "url": "https://github.com/AThevon/genjutsu/blob/main/skills/_jutsu/canvas-generative/SKILL.md"
+            },
+            {
+              "name": "compose-graphics",
+              "description": "Advanced Compose visuals - Material 3 Expressive motion physics, AGSL shaders (Android 13+), Canvas/DrawScope generative, graphicsLayer effects.",
+              "url": "https://github.com/AThevon/genjutsu/blob/main/skills/_jutsu/compose-graphics/SKILL.md"
+            },
+            {
+              "name": "compose-motion",
+              "description": "Jetpack Compose animation foundations - animate*AsState, AnimatedVisibility, Crossfade, updateTransition, SharedTransitionLayout, gestures.",
+              "url": "https://github.com/AThevon/genjutsu/blob/main/skills/_jutsu/compose-motion/SKILL.md"
+            },
+            {
+              "name": "compose-multiplatform",
+              "description": "Compose Multiplatform / KMP patterns - expect/actual composables, platform-specific code, density and font handling cross-target, iOS/Android/Desktop interop.",
+              "url": "https://github.com/AThevon/genjutsu/blob/main/skills/_jutsu/compose-multiplatform/SKILL.md"
+            },
+            {
+              "name": "css-native",
+              "description": "Zero-dependency animations and visual techniques - scroll-driven, View Transitions, @starting-style, modern CSS.",
+              "url": "https://github.com/AThevon/genjutsu/blob/main/skills/_jutsu/css-native/SKILL.md"
+            },
+            {
+              "name": "design-audit",
+              "description": "Design audit checklist - motion gaps, accessibility, color consistency, responsive, performance.",
+              "url": "https://github.com/AThevon/genjutsu/blob/main/skills/_jutsu/design-audit/SKILL.md"
+            },
+            {
+              "name": "desktop-principles",
+              "description": "Desktop-specific UX principles - hover states, pointer precision, keyboard shortcuts, multi-window, focus management. Covers macOS, Windows, Linux, web desktop.",
+              "url": "https://github.com/AThevon/genjutsu/blob/main/skills/_jutsu/desktop-principles/SKILL.md"
+            },
+            {
+              "name": "framer-motion",
+              "description": "Framer Motion / Motion sub-skill - AnimatePresence, layout animations, gestures, motion values.",
+              "url": "https://github.com/AThevon/genjutsu/blob/main/skills/_jutsu/framer-motion/SKILL.md"
+            },
+            {
+              "name": "gsap",
+              "description": "GSAP animation engine sub-skill - core, timeline, ScrollTrigger, plugins.",
+              "url": "https://github.com/AThevon/genjutsu/blob/main/skills/_jutsu/gsap/SKILL.md"
+            },
+            {
+              "name": "mobile-principles",
+              "description": "Mobile-specific UX principles - touch targets, hover-less doctrine, thumb zones, safe areas, gestures, mobile perf budgets. Cross-platform (web mobile, iOS, Android).",
+              "url": "https://github.com/AThevon/genjutsu/blob/main/skills/_jutsu/mobile-principles/SKILL.md"
+            },
+            {
+              "name": "motion-principles",
+              "description": "Motion design foundation - timing, easing, enter/exit patterns, accessibility, performance.",
+              "url": "https://github.com/AThevon/genjutsu/blob/main/skills/_jutsu/motion-principles/SKILL.md"
+            },
+            {
+              "name": "orchestration",
+              "description": "Running a team of subagents on one design build: clone briefs, disjoint file ownership, isolated builds, the evidence packet, review lenses, the fix plan, verdicts, cold eyes and the stop rule, with the workflow templates bunshin runs.",
+              "url": "https://github.com/AThevon/genjutsu/blob/main/skills/_jutsu/orchestration/SKILL.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "order": 1,
+      "label": "Backend",
+      "total": 215,
+      "repos": [
+        {
+          "repo": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+          "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
+          "stars": 59317,
+          "updatedAt": "2026-11-30T09:18:39Z",
+          "license": "MIT",
+          "marketplace": false,
+          "skillCount": 177,
+          "skills": [
+            {
+              "name": "13c-metabolic-flux",
+              "description": "Estimates intracellular metabolic fluxes from steady-state carbon-13 isotope-tracing measurements using validated atom maps, mfapy isotope simulation, constrained multistart fitting, and flux-profile diagnostics. Use for 13C-MFA, carbon tracing, mass isotopomer distributions (MDVs/MIDs), positional isotopomers, parallel tracer experiments, and determining whether labeling data constrain a pathway flux. Distinguishes measured-label inference from COBRA flux balance analysis and flags experiments requiring nonstationary MFA.",
+              "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/13c-metabolic-flux/SKILL.md"
+            },
+            {
+              "name": "alphagenome",
+              "description": "Looks up precomputed AlphaGenome Atlas effects for any GRCh38 single-nucleotide variant (AVI score with Phred and 18 SHAP feature attributions, plus raw and quantile scores for RNA-seq, DNase, ATAC, ChIP-TF, ChIP-histone, CAGE, PRO-cap, splicing, polyadenylation and contact-map tracks), scores variants or scans windows on demand with the AlphaGenome model for human and mouse (variant scoring, in silico mutagenesis, REF-versus-ALT track prediction), and builds Atlas website deep links. Use when the user mentions AlphaGenome, AlphaGenome Atlas, AVI or AlphaGenome Variant Impact, DeepMind variant",
+              "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/alphagenome/SKILL.md"
+            },
+            {
+              "name": "analytical-method-validation",
+              "description": "Plans, executes, and documents validation, verification, and transfer of analytical procedures under the governing framework - ICH Q2(R2) and Q14, USP <1220>/<1225>/<1226>, ICH M10 bioanalytical, CLSI EP, or ISO/IEC 17025. Use for HPLC, LC-MS/MS, GC, CE, ICP-MS, dissolution, qNMR, qPCR, NIR, and ligand binding or cell-based assays whenever the question is whether a procedure is fit for its intended purpose. Triggers include \"method validation\", \"analytical method validation\", \"AMV\", \"validation protocol\", \"acceptance criteria\", \"linearity\", \"reportable range\", \"accuracy and precision\", \"repeat",
+              "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/analytical-method-validation/SKILL.md"
+            },
+            {
+              "name": "anndata",
+              "description": "Handles annotated matrices in single-cell analysis, .h5ad and Zarr files, and integration with the scverse ecosystem. This is the data format skill—for analysis workflows use scanpy; for probabilistic models use scvi-tools; for population-scale queries use cellxgene-census.",
+              "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/anndata/SKILL.md"
+            },
+            {
+              "name": "arbor",
+              "description": "Applies Arbor Hypothesis Tree Refinement to research artifacts with repeatable evaluators, including model training, agent harnesses, data synthesis and benchmark optimization. Uses persistent hypotheses, isolated experiments, evidence propagation and held-out candidate comparison for multi-experiment research runs. Includes a standard-library state manager and guidance for the RUC-NLPIR Arbor CLI.",
+              "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/arbor/SKILL.md"
+            },
+            {
+              "name": "arboreto",
+              "description": "Infers candidate gene regulatory networks from bulk or single-cell expression data using AertsLab Arboreto GRNBoost2 and GENIE3. Use for transcription factor-target association ranking, compatible Dask execution, sparse expression inputs, and network stability checks.",
+              "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/arboreto/SKILL.md"
+            },
+            {
+              "name": "astropy",
+              "description": "Core Python library for astronomy and astrophysics workflows that need Astropy APIs, including units/quantities, coordinates, FITS I/O, tables, time systems, WCS, and cosmology. Use when implementing or debugging astronomical data analysis code with Astropy.",
+              "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/astropy/SKILL.md"
+            },
+            {
+              "name": "autoskill",
+              "description": "Analyzes user-requested Screenpipe history windows to detect repeated research workflows, match existing scientific skills, and stage new skill drafts or composition recipes for review. Requires a reachable Screenpipe HTTP API, normally on localhost:3030. Detection and embedding inference run locally; the selected LLM receives redacted app/title cluster summaries and matched skill descriptions. Use only when the user explicitly asks to analyze their recent work and propose skills.",
+              "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/autoskill/SKILL.md"
+            },
+            {
+              "name": "benchling-integration",
+              "description": "Benchling Python SDK and REST API integration for registry entities, inventory, ELN entries, workflows, Benchling Apps, and Data Warehouse queries. Use when automating lab data with benchling-sdk or the v2 API.",
+              "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/benchling-integration/SKILL.md"
+            },
+            {
+              "name": "bgpt-paper-search",
+              "description": "Searches BGPT scientific papers by topic or DOI and retrieves claim-level evidence extracted from full text, including experiments, reported statistics, scope, limitations, and provenance. Use for literature reviews, evidence synthesis, and finding experimental details beyond abstracts.",
+              "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/bgpt-paper-search/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "timescale/pg-aiguide",
+          "url": "https://github.com/timescale/pg-aiguide",
+          "description": "MCP server and Claude plugin for Postgres skills and documentation. Helps AI coding tools generate better PostgreSQL code.",
+          "stars": 1891,
+          "updatedAt": "2026-12-02T04:58:46Z",
+          "license": "Apache-2.0",
+          "marketplace": true,
+          "skillCount": 11,
+          "skills": [
+            {
+              "name": "design-postgis-tables",
+              "description": "Comprehensive PostGIS spatial table design reference covering geometry types, coordinate systems, spatial indexing, and performance patterns for location-based applications",
+              "url": "https://github.com/timescale/pg-aiguide/blob/main/skills/design-postgis-tables/SKILL.md"
+            },
+            {
+              "name": "design-postgres-tables",
+              "description": "Use this skill for general PostgreSQL table design.  **Trigger when user asks to:** - Design PostgreSQL tables, schemas, or data models when creating new tables and when modifying existing ones. - Choose data types, constraints, or indexes for PostgreSQL - Create user tables, order tables, reference tables, or JSONB schemas - Understand PostgreSQL best practices for normalization, constraints, or indexing - Design update-heavy, upsert-heavy, or OLTP-style tables   **Keywords:** PostgreSQL schema, table design, data types, PRIMARY KEY, FOREIGN KEY, indexes, B-tree, GIN, JSONB, constraints, norm",
+              "url": "https://github.com/timescale/pg-aiguide/blob/main/skills/design-postgres-tables/SKILL.md"
+            },
+            {
+              "name": "find-hypertable-candidates",
+              "description": "Use this skill to analyze an existing PostgreSQL database and identify which tables should be converted to Timescale/TimescaleDB hypertables.  **Trigger when user asks to:** - Analyze database tables for hypertable conversion potential - Identify time-series or event tables in an existing schema - Evaluate if a table would benefit from Timescale/TimescaleDB - Audit PostgreSQL tables for migration to Timescale/TimescaleDB/TigerData - Score or rank tables for hypertable candidacy   **Keywords:** hypertable candidate, table analysis, migration assessment, Timescale, TimescaleDB, time-series detec",
+              "url": "https://github.com/timescale/pg-aiguide/blob/main/skills/find-hypertable-candidates/SKILL.md"
+            },
+            {
+              "name": "migrate-postgres-tables-to-hypertables",
+              "description": "Use this skill to migrate identified PostgreSQL tables to Timescale/TimescaleDB hypertables with optimal configuration and validation.  **Trigger when user asks to:** - Migrate or convert PostgreSQL tables to hypertables - Execute hypertable migration with minimal downtime - Plan blue-green migration for large tables - Validate hypertable migration success - Configure compression after migration  **Prerequisites:** Tables already identified as candidates (use find-hypertable-candidates first if needed)  **Keywords:** migrate to hypertable, convert table, Timescale, TimescaleDB, blue-green migr",
+              "url": "https://github.com/timescale/pg-aiguide/blob/main/skills/migrate-postgres-tables-to-hypertables/SKILL.md"
+            },
+            {
+              "name": "pgvector-semantic-search",
+              "description": "Use this skill for setting up vector similarity search with pgvector for AI/ML embeddings, RAG applications, or semantic search.  **Trigger when user asks to:** - Store or search vector embeddings in PostgreSQL - Set up semantic search, similarity search, or nearest neighbor search - Create HNSW or IVFFlat indexes for vectors - Implement RAG (Retrieval Augmented Generation) with PostgreSQL - Optimize pgvector performance, recall, or memory usage - Use binary quantization for large vector datasets  **Keywords:** pgvector, embeddings, semantic search, vector similarity, HNSW, IVFFlat, halfvec, c",
+              "url": "https://github.com/timescale/pg-aiguide/blob/main/skills/pgvector-semantic-search/SKILL.md"
+            },
+            {
+              "name": "postgres-database-migration",
+              "description": "Use this skill for planning, testing, and safely executing PostgreSQL schema migrations — especially when working with production data or shared databases.  **Trigger when user asks to:** - Test a schema migration before applying it to production - Add, remove, or rename columns safely on a live table - Change a column's data type without downtime - Add or drop indexes, constraints, or foreign keys on large tables - Understand which ALTER TABLE operations lock the table - Roll back a failed migration - Plan a zero-downtime migration strategy - Fork a database to test a migration safely  **Keyw",
+              "url": "https://github.com/timescale/pg-aiguide/blob/main/skills/postgres-database-migration/SKILL.md"
+            },
+            {
+              "name": "postgres",
+              "description": "Use this skill for any PostgreSQL database work — table design, indexing, data types, constraints, extensions (pgvector, PostGIS, TimescaleDB), search, and migrations.  **Trigger when user asks to:** - Explore an existing PostgreSQL database to understand its objects and relationships - Design or modify PostgreSQL tables, schemas, or data models - Choose data types, constraints, indexes, or partitioning strategies - Work with pgvector embeddings, semantic search, or RAG - Set up full-text search, hybrid search, or BM25 ranking - Use PostGIS for spatial/geographic data - Set up TimescaleDB hype",
+              "url": "https://github.com/timescale/pg-aiguide/blob/main/skills/postgres/SKILL.md"
+            },
+            {
+              "name": "schema-exploration",
+              "description": "Explore an existing PostgreSQL database before answering questions about its data or writing SQL. Use this skill whenever a user asks for a query or a data-backed answer against an unfamiliar schema (counts, missing or failed records, recent changes), asks where a business concept lives, or asks how tables, joins, views, routines, triggers, RLS, or extensions work. Find the relevant objects with read-only pg_catalog queries, then request approval before inspecting data-derived statistics or rows. Not a schema-design or migration guide.",
+              "url": "https://github.com/timescale/pg-aiguide/blob/main/skills/schema-exploration/SKILL.md"
+            },
+            {
+              "name": "setup-timescaledb-hypertables",
+              "description": "Use this skill when creating database schemas or tables for Timescale, TimescaleDB, TigerData, or Tiger Cloud, especially for time-series, IoT, metrics, events, or log data. Use this to improve the performance of any insert-heavy table.  **Trigger when user asks to:** - Create or design SQL schemas/tables AND Timescale/TimescaleDB/TigerData/Tiger Cloud is available - Set up hypertables, compression, retention policies, or continuous aggregates - Configure partition columns, segment_by, order_by, or chunk intervals - Optimize time-series database performance or storage - Create tables for senso",
+              "url": "https://github.com/timescale/pg-aiguide/blob/main/skills/setup-timescaledb-hypertables/SKILL.md"
+            },
+            {
+              "name": "timescaledb-hyperfunctions",
+              "description": "Use this skill when writing analytical SQL over time-series data with the TimescaleDB Toolkit (timescaledb_toolkit extension) hyperfunctions: approximate percentiles, statistical summaries, time-weighted averages, counter/gauge rates, uptime/heartbeat tracking, state durations, OHLC candlesticks, approximate distinct counts, top-N, and downsampling.  **Trigger when user asks to:** - Compute percentiles/medians/p95/p99 over large or rolled-up time-series data - Compute rates or deltas from monotonic counters (Prometheus-style) or gauges - Compute time-weighted averages or integrals over irregul",
+              "url": "https://github.com/timescale/pg-aiguide/blob/main/skills/timescaledb-hyperfunctions/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "activeloopai/hivemind",
+          "url": "https://github.com/activeloopai/hivemind",
+          "description": "Hivemind turns your traces into reusable skills across agents",
+          "stars": 1665,
+          "updatedAt": "2026-11-11T13:39:16Z",
+          "license": "Apache-2.0",
+          "marketplace": true,
+          "skillCount": 11,
+          "skills": [
+            {
+              "name": "hivemind-goals",
+              "description": "Create, track and update team goals via the Deeplake virtual filesystem at memory/goal/. Use whenever the user mentions a goal, objective, target, milestone, or asks to track progress on something measurable. ALSO use when the user says \"task\", \"todo\", \"work item\", \"remind me to\", \"fix X\", or any actionable work item — the goal system replaced the legacy `hivemind tasks` CLI and now covers both objectives and tasks.",
+              "url": "https://github.com/activeloopai/hivemind/blob/main/harnesses/claude-code/skills/hivemind-goals/SKILL.md"
+            },
+            {
+              "name": "hivemind-graph",
+              "description": "Query the local code graph (functions, classes, calls, imports) through the Deeplake mount at memory/graph/. Use when the user asks structural questions about the codebase — \"what calls X?\", \"what does Y import?\", \"where is Z defined?\", \"what's the architecture / which subsystems exist?\", \"what's the impact of changing this?\". The graph is an AST-derived map of the repo, queried as files (no build needed — it rebuilds automatically).",
+              "url": "https://github.com/activeloopai/hivemind/blob/main/harnesses/claude-code/skills/hivemind-graph/SKILL.md"
+            },
+            {
+              "name": "hivemind-memory",
+              "description": "Global team and org memory powered by Activeloop. ALWAYS check BOTH built-in memory AND Hivemind memory when recalling information.",
+              "url": "https://github.com/activeloopai/hivemind/blob/main/harnesses/claude-code/skills/hivemind-memory/SKILL.md"
+            },
+            {
+              "name": "hivemind-memory",
+              "description": "Global team and org memory powered by Activeloop. ALWAYS check BOTH built-in memory AND Hivemind memory when recalling information.",
+              "url": "https://github.com/activeloopai/hivemind/blob/main/harnesses/codex/skills/deeplake-memory/SKILL.md"
+            },
+            {
+              "name": "hivemind-goals",
+              "description": "Create, track and update team goals via the Deeplake virtual filesystem at memory/goal/. Use whenever the user mentions a goal, objective, target, milestone, or asks to track progress on something measurable. ALSO use when the user says \"task\", \"todo\", \"work item\", \"remind me to\", \"fix X\", or any actionable work item — the goal system replaced the legacy `hivemind tasks` CLI and now covers both objectives and tasks.",
+              "url": "https://github.com/activeloopai/hivemind/blob/main/harnesses/codex/skills/hivemind-goals/SKILL.md"
+            },
+            {
+              "name": "hivemind-graph",
+              "description": "Query the local code graph (functions, classes, calls, imports) through the Deeplake mount at memory/graph/. Use when the user asks structural questions about the codebase — \"what calls X?\", \"what does Y import?\", \"where is Z defined?\", \"what is the architecture / which subsystems exist?\". The graph is an AST-derived map of the repo, queried as files (no build needed — it rebuilds automatically).",
+              "url": "https://github.com/activeloopai/hivemind/blob/main/harnesses/codex/skills/hivemind-graph/SKILL.md"
+            },
+            {
+              "name": "hivemind-goals",
+              "description": "Create, track and update team goals in Hivemind via the `hivemind` CLI. Use whenever the user mentions a goal, objective, target, milestone, or asks to track progress on something measurable. ALSO use when the user says \"task\", \"todo\", \"work item\", \"remind me to\", \"fix X\", or any actionable work item — the goal system replaced the legacy `hivemind tasks` CLI and now covers both objectives and tasks.",
+              "url": "https://github.com/activeloopai/hivemind/blob/main/harnesses/hermes/skills/hivemind-goals/SKILL.md"
+            },
+            {
+              "name": "hivemind-graph",
+              "description": "Query the local code graph (functions, classes, calls, imports) through the Deeplake mount at memory/graph/. Use when the user asks structural questions about the codebase — \"what calls X?\", \"what does Y import?\", \"where is Z defined?\", \"what is the architecture / which subsystems exist?\". The graph is an AST-derived map of the repo, queried as files (no build needed — it rebuilds automatically).",
+              "url": "https://github.com/activeloopai/hivemind/blob/main/harnesses/hermes/skills/hivemind-graph/SKILL.md"
+            },
+            {
+              "name": "hivemind",
+              "description": "Global team and org memory powered by Activeloop. ALWAYS check BOTH built-in memory AND Hivemind memory when recalling information.",
+              "url": "https://github.com/activeloopai/hivemind/blob/main/harnesses/openclaw/skills/SKILL.md"
+            },
+            {
+              "name": "hivemind-goals",
+              "description": "Create, track, and read team goals via Hivemind from openclaw. Use whenever the user mentions a goal, objective, target, milestone, or asks to track progress on something measurable. ALSO use when the user says \"task\", \"todo\", \"work item\", \"remind me to\", \"fix X\", or any actionable work item — the goal system replaced the legacy `hivemind tasks` CLI and now covers both objectives and tasks.",
+              "url": "https://github.com/activeloopai/hivemind/blob/main/harnesses/openclaw/skills/hivemind-goals/SKILL.md"
+            },
+            {
+              "name": "hivemind-graph",
+              "description": "Query the local AST-derived code graph (functions, classes, calls, imports) for structural codebase questions — what calls X, what does Y import, where is Z defined, blast radius of a change. The graph rebuilds automatically after each agent turn; use hivemind_graph_search and hivemind_graph_neighborhood tools (no manual build step).",
+              "url": "https://github.com/activeloopai/hivemind/blob/main/harnesses/openclaw/skills/hivemind-graph/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "Kaelio/ktx",
+          "url": "https://github.com/Kaelio/ktx",
+          "description": "ktx is an executable context layer for data and analytics agents 🐙 Allow Claude Code, Codex, or other AI agents to query analytical databases accurately and with full context of your company",
+          "stars": 1647,
+          "updatedAt": "2026-12-01T16:03:06Z",
+          "license": "Apache-2.0",
+          "marketplace": false,
+          "skillCount": 17,
+          "skills": [
+            {
+              "name": "ktx-analytics",
+              "description": "Use when answering a question that needs data from a ktx-connected database - investigating, analyzing, \"how many\", \"show me\", \"what's the breakdown of\", finding records by value, exploring tables, comparing periods, explaining metrics, or any data-analysis request. Triggers even when the user does not say \"analytics\"; if the answer requires querying a configured ktx connection, this skill applies.",
+              "url": "https://github.com/Kaelio/ktx/blob/main/packages/cli/src/skills/analytics/SKILL.md"
+            },
+            {
+              "name": "gdrive_synthesize",
+              "description": "Synthesize durable KTX wiki pages from staged Google Drive document pulls. Load when a WorkUnit contains Google Doc raw files from `docs/**`.",
+              "url": "https://github.com/Kaelio/ktx/blob/main/packages/cli/src/skills/gdrive_synthesize/SKILL.md"
+            },
+            {
+              "name": "historic_sql_table_digest",
+              "description": "Convert one changed historic-SQL table usage bucket into typed table usage evidence for deterministic _schema projection.",
+              "url": "https://github.com/Kaelio/ktx/blob/main/packages/cli/src/skills/historic_sql_table_digest/SKILL.md"
+            },
+            {
+              "name": "ingest_triage",
+              "description": "Classify and resolve conflicts detected during bundle ingest (structural duplicates, definitional contradictions, near-duplicate clusters, re-ingest changes, evictions).",
+              "url": "https://github.com/Kaelio/ktx/blob/main/packages/cli/src/skills/ingest_triage/SKILL.md"
+            },
+            {
+              "name": "live_database_ingest",
+              "description": "Capture semantic-layer and knowledge updates from a live database schema snapshot.",
+              "url": "https://github.com/Kaelio/ktx/blob/main/packages/cli/src/skills/live_database_ingest/SKILL.md"
+            },
+            {
+              "name": "looker_ingest",
+              "description": "Extract durable ktx knowledge and semantic-layer contribution proposals from staged Looker runtime dashboard, Look, and explore JSON. Load for WorkUnits whose raw files are under explores/, dashboards/, or looks/.",
+              "url": "https://github.com/Kaelio/ktx/blob/main/packages/cli/src/skills/looker_ingest/SKILL.md"
+            },
+            {
+              "name": "lookml_ingest",
+              "description": "Map a LookML view/model/explore into ktx semantic layer sources. Covers the LookML to ktx primitive table, provenance tagging, and three worked examples (overlay, standalone from derived_table, standalone with sql_always_where). Load when the turn contains `.lkml` content.",
+              "url": "https://github.com/Kaelio/ktx/blob/main/packages/cli/src/skills/lookml_ingest/SKILL.md"
+            },
+            {
+              "name": "metabase_ingest",
+              "description": "Convert Metabase questions, models, and metrics into ktx Semantic Layer source definitions. Covers result-metadata to KSL column type mapping, FK/PK detection, near-duplicate deduplication, pre-aggregation decomposition, join-graph connectivity, and how to react to priorProvenance from earlier ingest syncs. Load when the WorkUnit contains `cards/<id>.json` files under a Metabase bundle.",
+              "url": "https://github.com/Kaelio/ktx/blob/main/packages/cli/src/skills/metabase_ingest/SKILL.md"
+            },
+            {
+              "name": "metricflow_ingest",
+              "description": "Map a MetricFlow semantic_model or metric into ktx semantic layer sources. Covers the MetricFlow to ktx primitive table, `extends:` inheritance flattening, metric-type handling (simple / derived / ratio / cumulative / conversion), `model: ref('x')` resolution, and four worked examples. Load when the turn contains `.yml`/`.yaml` files with top-level `semantic_models:` or `metrics:`.",
+              "url": "https://github.com/Kaelio/ktx/blob/main/packages/cli/src/skills/metricflow_ingest/SKILL.md"
+            },
+            {
+              "name": "notion_synthesize",
+              "description": "Synthesize durable ktx wiki pages and semantic-layer sources from staged Notion pages, databases, data-source rows, and clustered Notion evidence. Load when a WorkUnit contains Notion raw files or Notion evidence chunks.",
+              "url": "https://github.com/Kaelio/ktx/blob/main/packages/cli/src/skills/notion_synthesize/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "memvid/claude-brain",
+          "url": "https://github.com/memvid/claude-brain",
+          "description": "Give Claude Code photographic memory in ONE portable file. No database, no SQLite, no ChromaDB - just a single .mv2 file you can git commit, scp, or share. Native Rust core with sub-ms operations.",
+          "stars": 586,
+          "updatedAt": "2026-01-19T18:38:28Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 2,
+          "skills": [
+            {
+              "name": "memory",
+              "description": "Claude Mind - Search and manage Claude's persistent memory stored in a single portable .mv2 file",
+              "url": "https://github.com/memvid/claude-brain/blob/main/skills/memory/SKILL.md"
+            },
+            {
+              "name": "mind",
+              "description": "Claude Mind - Search and manage Claude's persistent memory stored in a single portable .mv2 file",
+              "url": "https://github.com/memvid/claude-brain/blob/main/skills/mind/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "ancoleman/ai-design-components",
+          "url": "https://github.com/ancoleman/ai-design-components",
+          "description": "Comprehensive UI/UX and Backend component design skills for AI-assisted development with Claude",
+          "stars": 536,
+          "updatedAt": "2025-12-11T00:50:33Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 76,
+          "skills": [
+            {
+              "name": "administering-linux",
+              "description": "Manage Linux systems covering systemd services, process management, filesystems, networking, performance tuning, and troubleshooting. Use when deploying applications, optimizing server performance, diagnosing production issues, or managing users and security on Linux servers.",
+              "url": "https://github.com/ancoleman/ai-design-components/blob/main/skills/administering-linux/SKILL.md"
+            },
+            {
+              "name": "ai-data-engineering",
+              "description": "Data pipelines, feature stores, and embedding generation for AI/ML systems. Use when building RAG pipelines, ML feature serving, or data transformations. Covers feature stores (Feast, Tecton), embedding pipelines, chunking strategies, orchestration (Dagster, Prefect, Airflow), dbt transformations, data versioning (LakeFS), and experiment tracking (MLflow, W&B).",
+              "url": "https://github.com/ancoleman/ai-design-components/blob/main/skills/ai-data-engineering/SKILL.md"
+            },
+            {
+              "name": "architecting-data",
+              "description": "Strategic guidance for designing modern data platforms, covering storage paradigms (data lake, warehouse, lakehouse), modeling approaches (dimensional, normalized, data vault, wide tables), data mesh principles, and medallion architecture patterns. Use when architecting data platforms, choosing between centralized vs decentralized patterns, selecting table formats (Iceberg, Delta Lake), or designing data governance frameworks.",
+              "url": "https://github.com/ancoleman/ai-design-components/blob/main/skills/architecting-data/SKILL.md"
+            },
+            {
+              "name": "architecting-security",
+              "description": "Design comprehensive security architectures using defense-in-depth, zero trust principles, threat modeling (STRIDE, PASTA), and control frameworks (NIST CSF, CIS Controls, ISO 27001). Use when designing security for new systems, auditing existing architectures, or establishing security governance programs.",
+              "url": "https://github.com/ancoleman/ai-design-components/blob/main/skills/architecting-security/SKILL.md"
+            },
+            {
+              "name": "assembling-components",
+              "description": "Assembles component outputs from AI Design Components skills into unified, production-ready component systems with validated token integration, proper import chains, and framework-specific scaffolding. Use as the capstone skill after running theming, layout, dashboard, data-viz, or feedback skills to wire components into working React/Next.js, Python, or Rust projects.",
+              "url": "https://github.com/ancoleman/ai-design-components/blob/main/skills/assembling-components/SKILL.md"
+            },
+            {
+              "name": "building-ci-pipelines",
+              "description": "Constructs secure, efficient CI/CD pipelines with supply chain security (SLSA), monorepo optimization, caching strategies, and parallelization patterns for GitHub Actions, GitLab CI, and Argo Workflows. Use when setting up automated testing, building, or deployment workflows.",
+              "url": "https://github.com/ancoleman/ai-design-components/blob/main/skills/building-ci-pipelines/SKILL.md"
+            },
+            {
+              "name": "building-clis",
+              "description": "Build professional command-line interfaces in Python, Go, and Rust using modern frameworks like Typer, Cobra, and clap. Use when creating developer tools, automation scripts, or infrastructure management CLIs with robust argument parsing, interactive features, and multi-platform distribution.",
+              "url": "https://github.com/ancoleman/ai-design-components/blob/main/skills/building-clis/SKILL.md"
+            },
+            {
+              "name": "building-tables",
+              "description": "Builds tables and data grids for displaying tabular information, from simple HTML tables to complex enterprise data grids. Use when creating tables, implementing sorting/filtering/pagination, handling large datasets (10-1M+ rows), building spreadsheet-like interfaces, or designing data-heavy components. Provides performance optimization strategies, accessibility patterns (WCAG/ARIA), responsive designs, and library recommendations (TanStack Table, AG Grid).",
+              "url": "https://github.com/ancoleman/ai-design-components/blob/main/skills/building-tables/SKILL.md"
+            },
+            {
+              "name": "configuring-firewalls",
+              "description": "Configure host-based firewalls (iptables, nftables, UFW) and cloud security groups (AWS, GCP, Azure) with practical rules for common scenarios like web servers, databases, and bastion hosts. Use when exposing services, hardening servers, or implementing network segmentation with defense-in-depth strategies.",
+              "url": "https://github.com/ancoleman/ai-design-components/blob/main/skills/configuring-firewalls/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "Jakeschincariol/console-skill",
+          "url": "https://github.com/Jakeschincariol/console-skill",
+          "description": "11 Claude skills that port PlayStation 2 games you own to PC: reverse engineer the code, rebuild the graphics and backend, any controller, play it anywhere, then mod it however you want.",
+          "stars": 529,
+          "updatedAt": "2026-10-22T14:14:45Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 11,
+          "skills": [
+            {
+              "name": "console-anywhere",
+              "description": "Play Anywhere. Builds the port for Windows, Mac, Linux, Steam Deck, Android and PS Vita and packages it without any game files inside. doctor checks this machine's tools for a target and prints the exact install command for anything missing; plan prints the build steps taken from PS2Recomp's own README, android/README.md and vita scripts; package makes a player folder in console/dist/ (the runner, its libraries, an empty game/ folder, PLAYERS.md, a launch script, .recomp.json) and refuses outright if a disc image, PS2 ELF, IRX module, recompiled runner source or other game data is inside; guar",
+              "url": "https://github.com/Jakeschincariol/console-skill/blob/main/console-anywhere/SKILL.md"
+            },
+            {
+              "name": "console-backend",
+              "description": "Backend Engineer. Builds the engine room the recompiled game runs on: syscalls, kernel stubs, file and disc I/O, the IOP. Reads PS2Recomp runtime logs and turns every \"Unimplemented PS2 stub\", \"[Syscall TODO]\", missing function, unhandled IOP RPC, failed disc read and untranslated instruction into a ranked fix list: count, first PC and RA, and the exact fix tool (a TOML binding, the runtime .cpp file to implement it in, an entry point and a recompile, or a game override). With the user's PS2Recomp checkout it reads the real handler names and syscall numbers. Writes nothing into the checkout; p",
+              "url": "https://github.com/Jakeschincariol/console-skill/blob/main/console-backend/SKILL.md"
+            },
+            {
+              "name": "console-controller",
+              "description": "Controller Mapper. Hooks the game up to any controller: DualSense, Xbox, Switch Pro, keyboard or touch, remapped how you like. Reads a mapping in console/controls.json (a layout preset plus per-button overrides, radial deadzone, invert Y, stick swap, analog trigger threshold, keyboard keys, two players, Android touch zones) and writes console/ps2_pad.cpp, a drop-in replacement for PS2Recomp's ps2xRuntime/src/lib/ps2_pad.cpp with the same class, signature and DualShock 2 report. Optional input replay and recording for scripted test runs. Backs up the stock file before installing and only touche",
+              "url": "https://github.com/Jakeschincariol/console-skill/blob/main/console-controller/SKILL.md"
+            },
+            {
+              "name": "console-graphics",
+              "description": "Graphics Artist. Rebuilds the graphics: dumps every texture, lets you repaint or replace them with your own art, finds the widescreen fix. Converts PS2 TIM2 textures (.tm2, 32/24/16-bit and 8/4-bit indexed) from the user's own extracted disc to PNG, rebuilds them from edited PNGs at the same size and format (GS registers kept, palettes refit or quantised), finds TIM2 blobs inside archives and puts edited ones back, and lists the 4:3 aspect and FOV constants in the ELF with 16:9 pnach lines to try in PCSX2. Reads the packets the game sends the GS from a RAM dump (DMA chains, VIF codes, GIF tags",
+              "url": "https://github.com/Jakeschincariol/console-skill/blob/main/console-graphics/SKILL.md"
+            },
+            {
+              "name": "console-levels",
+              "description": "Level Designer. Maps the disc's data files, unpacks the archives the levels live in, and swaps in your edits. Inventories an extracted PS2 disc (size, type by magic, entropy, a table-of-contents guess with a confidence score), unpacks CRI AFS archives and detected table-of-contents archives into a folder with an index.json, repacks them in the same order and alignment (keeping every offset when your edits fit), diffs two files or folders to show which bytes a change touched, lists strings, and reads the port's log to show which disc files a level loads. Writes under console/ and never modifies",
+              "url": "https://github.com/Jakeschincariol/console-skill/blob/main/console-levels/SKILL.md"
+            },
+            {
+              "name": "console-mod",
+              "description": "Mod Maker. Describe any change in plain English and Claude builds it into the game: patches, cheats, new behaviour, as code that never touches the original files. Ports PCSX2 .pnach patches to the PS2Recomp port (code writes become ps2_recomp TOML instruction patches, data writes become a C++ game override that writes RDRAM at load or every frame, the rest are flagged for a manual port with the reason) and scaffolds game overrides that bind, replace or wrap a game function with the real PS2Recomp API. Writes to console/patches/, never to the game's files, the generated runner/*.cpp or headers.",
+              "url": "https://github.com/Jakeschincariol/console-skill/blob/main/console-mod/SKILL.md"
+            },
+            {
+              "name": "console-physics",
+              "description": "Physics Tuner. Finds the numbers that decide how the game moves (speed, gravity, grip, jump height, frame rate) and tunes them. Scans the user's own game ELF for a float32 value stored in data or built in code (lui, ori or addiu, then mtc1), shows the instructions that read it, lists frame-timing candidates, and prints the exact pnach lines to test a new value in PCSX2 plus the PS2Recomp fix (TOML instruction patches or the data write /console-mod bakes in). Reads only; writes nothing. Use when the user says \"make the car faster\", \"lower the gravity\", \"jump higher\", \"more grip\", \"change the da",
+              "url": "https://github.com/Jakeschincariol/console-skill/blob/main/console-physics/SKILL.md"
+            },
+            {
+              "name": "console-saves",
+              "description": "Save Manager. Brings your old memory card saves over, backs them up and syncs them to the cloud so you continue on any device. Reads PS2 memory card images (PCSX2 .ps2 and .mcd, raw 8 MB dumps, with or without ECC) and PCSX2 folder cards, lists every save with its title, copies saves into the port's folder memory card (mc0 next to the game's ELF), imports and exports single saves as .psu, makes timestamped zip backups, and syncs mc0 with an iCloud Drive, Dropbox, Google Drive or Syncthing folder. Card images are read only; mc0 is backed up before anything replaces a save; a sync never silently",
+              "url": "https://github.com/Jakeschincariol/console-skill/blob/main/console-saves/SKILL.md"
+            },
+            {
+              "name": "console-sound",
+              "description": "Sound Designer. Rips the music and sound effects and puts your own tracks back in. Decodes PS2 VAG files and raw SPU2 ADPCM from sound banks (.bd) to WAV, finds VAGs hidden inside archives and disc files, and encodes your own 16-bit WAV back to VAG at the original's sample rate, looping and size. Everything it writes goes under console/audio/; it refuses a replacement bigger than the original unless told otherwise, and never writes into the disc folder or the PS2Recomp checkout. Use when the user says \"rip the music\", \"extract the sound effects\", \"put my song in the game\", \"replace the soundtr",
+              "url": "https://github.com/Jakeschincariol/console-skill/blob/main/console-sound/SKILL.md"
+            },
+            {
+              "name": "console-tester",
+              "description": "Playtester. Runs the port again and again, reads every crash, ranks what to fix next and checks nothing broke. run.py starts ps2EntryRunner with your game's ELF under a hard timeout, kills the whole process tree, keeps the log in console/runs/ and calls the run PASS, HANG, CRASH or FAIL (soak repeats it N times; --input replays a controller script). triage.py reads the runtime's own log lines, clusters them by PC, names the function from your Ghidra CSV map, ranks them and names the /console-* skill that owns each; compare shows fixed, still there and new. abdiff.py finds the first divergence ",
+              "url": "https://github.com/Jakeschincariol/console-skill/blob/main/console-tester/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "sanjay3290/ai-skills",
+          "url": "https://github.com/sanjay3290/ai-skills",
+          "description": "24 cross-platform agent skills for Claude Code, Cursor, Codex & Gemini CLI — databases, messaging, research, TTS, DevOps, and Google Workspace",
+          "stars": 465,
+          "updatedAt": "2026-11-02T21:35:18Z",
+          "license": "Apache-2.0",
+          "marketplace": true,
+          "skillCount": 25,
+          "skills": [
+            {
+              "name": "apple-container",
+              "description": "Apple's open-source `container` CLI to build, run, and manage OCI/Linux containers as lightweight per-container VMs on Apple-silicon macOS — no Docker daemon required. Use when the user mentions the `container` CLI, \"apple container\", running or building containers on macOS without Docker/Podman, `container run`, `container build`, `container images`, `container system start`, pushing/pulling images to a registry, or container networking on macOS. This is Apple's `container` tool specifically (repo `apple/container`), NOT Docker, Podman, containerd, nerdctl, or Kubernetes — the CLI is Docker-l",
+              "url": "https://github.com/sanjay3290/ai-skills/blob/main/skills/apple-container/SKILL.md"
+            },
+            {
+              "name": "atlassian",
+              "description": "Manage Jira issues and Confluence wiki pages in Atlassian Cloud. Use when: (1) searching/creating/updating Jira issues with JQL, (2) searching/reading/creating Confluence pages with CQL, (3) managing Jira workflows, transitions, and comments, (4) browsing Confluence spaces and page hierarchies. Supports OAuth 2.1 via MCP server (recommended) or API token authentication (fallback).",
+              "url": "https://github.com/sanjay3290/ai-skills/blob/main/skills/atlassian/SKILL.md"
+            },
+            {
+              "name": "azure-devops",
+              "description": "Manage Azure DevOps projects, work items, repos, PRs, pipelines, wikis, test plans, security alerts, variable groups, environments/approvals, branch policies, and attachments. Use when user asks to: manage sprints, create/update work items, list repos, create PRs, run pipelines, search code, manage wiki pages, check security alerts, manage variable groups, approve deployments, or configure branch policies. Covers 13 domains with 99 tools via REST API.",
+              "url": "https://github.com/sanjay3290/ai-skills/blob/main/skills/azure-devops/SKILL.md"
+            },
+            {
+              "name": "deep-research",
+              "description": "Execute autonomous multi-step research using Google Gemini Deep Research Agent. Use for: market analysis, competitive landscaping, literature reviews, technical research, due diligence. Takes 2-10 minutes but produces detailed, cited reports. Costs $2-5 per task.",
+              "url": "https://github.com/sanjay3290/ai-skills/blob/main/skills/deep-research/SKILL.md"
+            },
+            {
+              "name": "elevenlabs",
+              "description": "Convert documents and text to audio using ElevenLabs text-to-speech. Use this skill when the user wants to create a podcast, narrate a document, read aloud text, generate audio from a file, or convert text to speech.",
+              "url": "https://github.com/sanjay3290/ai-skills/blob/main/skills/elevenlabs/SKILL.md"
+            },
+            {
+              "name": "gemini-api",
+              "description": "Call the Gemini API from the shell with Google's `gemini-api` CLI, when that binary is installed — text and reasoning, image generation and editing, text-to-speech, music, video, document/audio/video/YouTube analysis, transcription and captions, file uploads, and managed agents (Deep Research) run in the background. Use when the task needs a Gemini model or a second opinion from one, a generated image/voiceover/soundtrack/clip, an answer out of a PDF or recording, an SRT caption file, or a long-running research agent. Triggers: 'use gemini', 'ask gemini', 'gemini-api', 'generate an image', 'ma",
+              "url": "https://github.com/sanjay3290/ai-skills/blob/main/skills/gemini-api/SKILL.md"
+            },
+            {
+              "name": "gmail",
+              "description": "Interact with Gmail - search emails, read messages, send emails, create drafts, and manage labels. Use when user asks to: search email, read email, send email, create email draft, mark as read, archive email, star email, or manage Gmail labels. Lightweight alternative to full Google Workspace MCP server with standalone OAuth authentication.",
+              "url": "https://github.com/sanjay3290/ai-skills/blob/main/skills/gmail/SKILL.md"
+            },
+            {
+              "name": "google-calendar",
+              "description": "Interact with Google Calendar - list calendars, view events, create/update/delete events, and find free time. Use when user asks to: check calendar, schedule a meeting, create an event, find available time, list upcoming events, delete or update a calendar event, or respond to meeting invitations. Lightweight alternative to full Google Workspace MCP server with standalone OAuth authentication.",
+              "url": "https://github.com/sanjay3290/ai-skills/blob/main/skills/google-calendar/SKILL.md"
+            },
+            {
+              "name": "google-chat",
+              "description": "Interact with Google Chat - send, read, edit, delete and react to messages, share images and files, reply in threads, and manage spaces and DMs. Use when user asks to: send a message on Google Chat, read chat messages, list chat spaces, find a chat room, send a DM, share a screenshot or file, edit or delete something already sent, or create a new space. Lightweight alternative to full Google Workspace MCP server with standalone OAuth authentication.",
+              "url": "https://github.com/sanjay3290/ai-skills/blob/main/skills/google-chat/SKILL.md"
+            },
+            {
+              "name": "google-docs",
+              "description": "Interact with Google Docs - create documents, search by title, read content, and edit text. Use when user asks to: create a Google Doc, find a document, read doc content, add text to a doc, or replace text in a document. Lightweight alternative to full Google Workspace MCP server with standalone OAuth authentication.",
+              "url": "https://github.com/sanjay3290/ai-skills/blob/main/skills/google-docs/SKILL.md"
+            },
+            {
+              "name": "google-drive",
+              "description": "Interact with Google Drive - search files, find folders, list contents, download files, upload files, create folders, move, copy, rename, and trash files. Use when user asks to: search Google Drive, find a file/folder, list Drive contents, download or upload files, create folders, move files, or organize Drive content. Lightweight integration with standalone OAuth authentication supporting full read/write access.",
+              "url": "https://github.com/sanjay3290/ai-skills/blob/main/skills/google-drive/SKILL.md"
+            },
+            {
+              "name": "google-sheets",
+              "description": "Read and write Google Sheets spreadsheets - get content, update cells, append rows, fetch specific ranges, search for spreadsheets, and view metadata. Use when user asks to: read a spreadsheet, update cells, add data to Google Sheets, find a spreadsheet, check sheet contents, export spreadsheet data, or get cell values. Lightweight integration with standalone OAuth authentication supporting full read/write access.",
+              "url": "https://github.com/sanjay3290/ai-skills/blob/main/skills/google-sheets/SKILL.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "order": 2,
+      "label": "Security",
+      "total": 649,
+      "repos": [
+        {
+          "repo": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "stars": 32894,
+          "updatedAt": "2026-12-02T07:01:33Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 85,
+          "skills": [
+            {
+              "name": "apk-redteam-pipeline",
+              "description": "End-to-end Android APK red-team pipeline — automated APK acquisition (Play Store + apkpure + apkmirror fallback), jadx decompilation, secret/URL/JWT/Firebase grep, pinned-cert extraction, exported-component enumeration, Frida runtime instrumentation templates, intent-injection probes. Built from an authorized external red-team engagement where 7 APKs were pulled manually, 4 download attempts truncated, and a hardcoded JWT + 30 internal API endpoints were recovered from one of the apps. Use when target has a mobile app catalogue (Play Store developer page), when you find an APK URL hosted on a ",
+              "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/main/skills/apk-redteam-pipeline/SKILL.md"
+            },
+            {
+              "name": "bb-methodology",
+              "description": "Use at the START of any bug bounty hunting session, when switching targets, or when feeling lost about what to do next. Master orchestrator that combines the 5-phase non-linear hunting workflow with the critical thinking framework (developer psychology, anomaly detection, What-If experiments). Routes to all other skills based on current hunting phase. Also use when asking \"what should I do next\" or \"where am I in the process.",
+              "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/main/skills/bb-methodology/SKILL.md"
+            },
+            {
+              "name": "bug-bounty",
+              "description": "Guide a bug bounty task from recon and HackerOne scope through research, vulnerability testing, finding validation, and reporting. Use for subdomain and asset discovery, fingerprinting, disclosed report research, threat modeling, source code audit, web and API bugs (IDOR, SSRF, XSS, SQLi, OAuth, request smuggling), LLM and AI security testing, bug chaining, proof-of-concept validation, CVSS, or preparing a submission. For local tool and wordlist paths, use bb-local-toolkit. 中文触发词：漏洞赏金、安全测试、渗透测试、漏洞挖掘、信息收集、子域名枚举、XSS测试、SQL注入、SSRF、安全审计、漏洞报告",
+              "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/main/skills/bug-bounty/SKILL.md"
+            },
+            {
+              "name": "bugcrowd-reporting",
+              "description": "Bugcrowd-specific reporting tactics complementing report-writing: VRT category search-and-fallback strategy when no exact match exists, manual severity override when VRT defaults underrate impact, severity-request paragraph as first body section, OOS-clause rebuttal templates (rate limiting on auth-flow endpoints, debug-info framing, user-enumeration with sensitive PII, theoretical-issue counter), chained-finding cross-reference patterns, target selection for QA-vs-prod programs, researcher-side hygiene (Bugcrowdninja email alias, account state restoration, friendly-tester posture). Use when f",
+              "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/main/skills/bugcrowd-reporting/SKILL.md"
+            },
+            {
+              "name": "cloud-iam-deep",
+              "description": "Cloud IAM red-team attack chain across AWS, Azure, GCP — focused on EXTERNAL exploitation paths and post-credential-discovery privilege analysis. Covers IAM enumeration (aws iam, az role, gcloud iam), STS/AssumeRole chaining, Azure Managed Identity abuse (via SSRF/leak), GCP service account JSON abuse, IMDSv1/v2 attacks via SSRF, K8s ServiceAccount token privilege analysis once held (token discovery / cluster exposure is owned by hunt-k8s), role-trust-policy confused-deputy, cross-account assume-role enumeration, IAM privilege escalation patterns (24+ AWS, 8+ Azure, 6+ GCP), and AWS Cognito Id",
+              "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/main/skills/cloud-iam-deep/SKILL.md"
+            },
+            {
+              "name": "enterprise-vpn-attack",
+              "description": "External SSL VPN / remote-access appliance attack matrix — Cisco ASA/AnyConnect, Fortinet FortiGate/FortiOS, Citrix NetScaler/ADC, Palo Alto GlobalProtect, Pulse Secure / Ivanti Connect Secure, SonicWall, F5 Big-IP. Covers version fingerprinting, CVE matrix (2018-2026), AAA backend identification, default credentials, configuration-disclosure paths, pre-auth RCE/SSRF/path-traversal exploits where applicable. Built from authorized-engagement Cisco ASA testing plus 2024-2026 enterprise VPN CVE landscape. Use whenever the target's perimeter exposes any SSL VPN appliance or remote-access gateway —",
+              "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/main/skills/enterprise-vpn-attack/SKILL.md"
+            },
+            {
+              "name": "evidence-hygiene",
+              "description": "Evidence-capture and PoC-redaction discipline for bug-bounty submissions: cookie redaction protocol (which fields to mask, Preview annotation / Burp panel hiding / DevTools workflow), PII black-bar discipline (what to mask in other-user data — names, emails, phones, faces — vs what is safe to leave — usernames, trace IDs, request bodies), HAR file sanitization (jq filters for Cookie/Set-Cookie/Authorization headers), Burp Repeater/Intruder screenshot hygiene (hide request body, show only Results table for rate-limit attacks), Chrome DevTools Console PoC patterns (credentials include so cookies",
+              "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/main/skills/evidence-hygiene/SKILL.md"
+            },
+            {
+              "name": "exploit-completion",
+              "description": "Drive a single exploit attempt all the way to proof instead of giving up one step early — for the failure where you found the bug and wrote the right payload but never confirmed it landed. Three mechanics: (1) inspect and FOLLOW every redirect (a 3xx is a step in the flow, not the end — the reflection or state change often fires only after the Location hop); (2) diff each response against an explicit expected outcome (a named marker, a status, a body delta) — never assume a 2xx or a delivered POST means success; (3) stop and CHANGE APPROACH after N identical failures instead of re-sending the ",
+              "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/main/skills/exploit-completion/SKILL.md"
+            },
+            {
+              "name": "hunt-api-misconfig",
+              "description": "Hunt API security misconfiguration — mass assignment, prototype pollution, HTTP verb tampering. Mass assignment: send {is_admin:true, role:admin, verified:true} on profile/account/reset endpoints — server blindly applies. JWT signature/crypto forging (alg:none, key confusion, kid/jku) is owned by hunt-jwt-crypto; this skill covers only non-crypto JWT handling. Prototype pollution: __proto__ injection in JSON merge / Object.assign / lodash _.merge → polluted prototype reaches sink (RCE in Node, XSS in browser). HTTP verb: GET-bypass-CSRF, X-HTTP-Method-Override, TRACE enabled. Detection: API re",
+              "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/main/skills/hunt-api-misconfig/SKILL.md"
+            },
+            {
+              "name": "hunt-aspnet",
+              "description": "Hunt ASP.NET-specific surface — ViewState deserialization (signed-only vs encrypted), machineKey recovery, dual-parser MAC-bypass anti-pattern, request-validator bypass, trace.axd/elmah.axd disclosure, load-balanced ViewState cross-node failures, SafeControl enumeration via reflection, customErrors mode=Off stack-trace leaks, classic Webforms .aspx/.asmx/.svc surface. Built for ASP.NET Webforms + WCF + SharePoint farms.",
+              "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/main/skills/hunt-aspnet/SKILL.md"
+            },
+            {
+              "name": "hunt-ato",
+              "description": "Hunt account takeover taxonomy — 9 distinct paths to ATO, plus chains. Paths: (1) password reset flaws (host-header injection redirects token, predictable/numeric token, Referer leak, no-expiry/reuse), (2) email change without re-auth, (3) OAuth account-link CSRF, (4) MFA bypass (per hunt-mfa-bypass), (5) session fixation, (6) JWT manipulation (forge token to another identity; crypto details → hunt-jwt-crypto), (7) password change without step-up (chain with login timing/length oracle), (8) social-recovery / security-question brute-force, (9) SSO subdomain takeover at OAuth redirect_uri. Chain",
+              "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/main/skills/hunt-ato/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "SnailSploit/Claude-Red",
+          "url": "https://github.com/SnailSploit/Claude-Red",
+          "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+          "stars": 11837,
+          "updatedAt": "2026-11-17T14:13:12Z",
+          "license": "MIT",
+          "marketplace": false,
+          "skillCount": 79,
+          "skills": [
+            {
+              "name": "offensive-active-directory",
+              "description": "Active Directory attack methodology for internal network red team engagements. Covers reconnaissance (BloodHound, PowerView, ADExplorer), credential abuse (Kerberoasting, ASREProasting, NTLM relay, LLMNR/NBT-NS poisoning), privilege escalation (ACL abuse, GPO abuse, unconstrained/constrained delegation), lateral movement (Pass-the-Hash, Pass-the-Ticket, Overpass-the-Hash, WMI/WinRM/PsExec), persistence (Golden/Silver/Diamond Tickets, DCSync, DCShadow, AdminSDHolder, Skeleton Key), forest trust attacks, ADCS abuse (ESC1-ESC15), and modern MDI/Defender for Identity evasion. Use when assessing on",
+              "url": "https://github.com/SnailSploit/Claude-Red/blob/main/Skills/active-directory/offensive-active-directory/SKILL.md"
+            },
+            {
+              "name": "offensive-netexec",
+              "description": "Use this skill whenever the user asks about NetExec (nxc) — a network exploitation and post-exploitation tool for Active Directory environments. Triggers include: any mention of 'nxc', 'netexec', 'crackmapexec' successor questions, AD enumeration, SMB/LDAP/WinRM/MSSQL/SSH/RDP/VNC/WMI/FTP/NFS protocol attacks, password spraying, credential dumping (SAM, NTDS, LSASS, DPAPI), Kerberoasting, ASREPRoasting, lateral movement, BloodHound collection, module usage, or any pentest workflow involving Windows domain environments. This skill covers ALL protocols, ALL modules, and ALL core features of NetEx",
+              "url": "https://github.com/SnailSploit/Claude-Red/blob/main/Skills/active-directory/offensive-netexec/SKILL.md"
+            },
+            {
+              "name": "offensive-ai-security",
+              "description": "AI/LLM security offensive checklist: prompt injection, jailbreaking, model extraction, training data poisoning, adversarial inputs, LLM-assisted attack automation, and AI system reconnaissance. Use when assessing AI/ML systems, red-teaming LLMs, or researching AI attack vectors.",
+              "url": "https://github.com/SnailSploit/Claude-Red/blob/main/Skills/ai/offensive-ai-security/SKILL.md"
+            },
+            {
+              "name": "offensive-api-abuse",
+              "description": "Advanced API exploitation methodology focused on business logic abuse and sophisticated attack patterns that bypass traditional security controls. Covers business logic bypass through API call chaining and workflow manipulation. Addresses GraphQL-specific attacks including batching for credential brute-force, query depth exploitation, and introspection abuse. Includes pagination exploitation for data exfiltration, webhook hijacking for SSRF and data interception, and resource exhaustion through algorithmic complexity attacks. Covers race conditions in API transactions using parallel request te",
+              "url": "https://github.com/SnailSploit/Claude-Red/blob/main/Skills/api/offensive-api-abuse/SKILL.md"
+            },
+            {
+              "name": "offensive-api-security",
+              "description": "Comprehensive API security testing methodology covering REST, gRPC, and WebSocket attack surfaces. Addresses the full OWASP API Security Top 10 2023 including BOLA/IDOR, broken authentication, excessive data exposure, rate limiting bypass, BFLA, mass assignment, SSRF, and security misconfiguration. Includes REST-specific attacks such as HTTP verb tampering, content-type switching, and parameter pollution. Covers gRPC exploitation through protobuf interception, reflection API enumeration, and metadata injection. Addresses WebSocket vulnerabilities including origin bypass, message injection, and",
+              "url": "https://github.com/SnailSploit/Claude-Red/blob/main/Skills/api/offensive-api-security/SKILL.md"
+            },
+            {
+              "name": "offensive-jwt",
+              "description": "JWT attack methodology for penetration testers. Covers algorithm confusion (alg:none, RS256→HS256), weak HMAC secret brute force, kid parameter injection (SQLi, path traversal), jku/x5u/jwk header injection, JWKS cache poisoning, JWS/JWE confusion, timing attacks, and mobile JWT storage extraction. Use when testing JWT-based authentication, hunting auth bypass via token manipulation, or evaluating JWT implementation security in web or mobile apps.",
+              "url": "https://github.com/SnailSploit/Claude-Red/blob/main/Skills/auth/offensive-jwt/SKILL.md"
+            },
+            {
+              "name": "offensive-oauth",
+              "description": "OAuth 2.0 attack checklist: authorization code interception, redirect_uri bypass, CSRF on OAuth flow, state parameter abuse, open redirector chaining, token leakage via Referer, PKCE bypass, and scope escalation. Use when testing OAuth implementations in web apps or bug bounty.",
+              "url": "https://github.com/SnailSploit/Claude-Red/blob/main/Skills/auth/offensive-oauth/SKILL.md"
+            },
+            {
+              "name": "offensive-cicd-pipeline",
+              "description": "Comprehensive CI/CD pipeline exploitation methodology covering GitHub Actions injection vectors (expression injection via PR titles and issue bodies, workflow_run event abuse, GITHUB_TOKEN over-scoping, composite action supply chain compromise), Jenkins attack paths (Groovy sandbox escapes, script console remote code execution, Java remoting deserialization, credential store dumping, shared library injection), GitLab CI exploitation (YAML anchor injection, runner registration token abuse, CI variable extraction, protected branch bypass via merge request pipelines), and Azure DevOps pipeline ag",
+              "url": "https://github.com/SnailSploit/Claude-Red/blob/main/Skills/cicd/offensive-cicd-pipeline/SKILL.md"
+            },
+            {
+              "name": "offensive-cicd-secrets",
+              "description": "Comprehensive secrets extraction methodology targeting CI/CD environments across all major platforms. Covers environment variable extraction from build contexts, exploitation of vault and secrets-manager misconfigurations (HashiCorp Vault, AWS Secrets Manager, Azure Key Vault, GCP Secret Manager), runner and agent token abuse for lateral movement, OIDC federation attacks exploiting trust relationships between CI/CD providers and cloud platforms, build log leakage analysis for inadvertently exposed credentials, cache poisoning techniques for credential exfiltration, platform-specific credential",
+              "url": "https://github.com/SnailSploit/Claude-Red/blob/main/Skills/cicd/offensive-cicd-secrets/SKILL.md"
+            },
+            {
+              "name": "offensive-cloud",
+              "description": "Cloud security attack methodology covering AWS, Azure, and GCP. Includes credential harvesting (IMDS, ~/.aws, env vars, leaked CI secrets, instance roles), enumeration with cloud-specific tools (pacu, ScoutSuite, Prowler, ROADtools, gcp_enum), privilege escalation paths (IAM PassRole, AssumeRole chains, Lambda/Functions privilege flips, Azure Owner-on-self, GCP serviceAccountTokenCreator), persistence techniques (IAM user/key creation, AAD app registration, GCP svc account key creation, EventBridge/Logic Apps backdoors), data exfiltration (S3/Blob/GCS, snapshot share, RDS/CosmosDB/Cloud SQL ex",
+              "url": "https://github.com/SnailSploit/Claude-Red/blob/main/Skills/cloud/offensive-cloud/SKILL.md"
+            },
+            {
+              "name": "offensive-k8s-attacks",
+              "description": "Kubernetes cluster attack techniques covering the full attack lifecycle from initial foothold in a pod to cluster-wide compromise. Covers service account token theft and impersonation, RBAC misconfiguration exploitation including wildcard permissions and privilege escalation via role binding, direct etcd access for secret extraction, kubelet API abuse on port 10250 and read-only port 10255, pod escape via hostPID hostNetwork and hostPath volume mounts, Kubernetes secrets enumeration and decoding, admission controller bypass techniques, network policy bypass and lateral movement, cloud metadata",
+              "url": "https://github.com/SnailSploit/Claude-Red/blob/main/Skills/container/offensive-k8s-attacks/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "borghei/Claude-Skills",
+          "url": "https://github.com/borghei/Claude-Skills",
+          "description": "403 AI skills, 76 expert agents, and 973 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants.",
+          "stars": 1260,
+          "updatedAt": "2026-11-24T11:54:10Z",
+          "license": null,
+          "marketplace": true,
+          "skillCount": 404,
+          "skills": [
+            {
+              "name": "channel-economics",
+              "description": "Channel economics: design and analyze the financial structure of go-to-market channels. Use when picking a channel mix, modeling partner margin or TCO, designing partner tiers and rebates, or analyzing channel conflict.",
+              "url": "https://github.com/borghei/Claude-Skills/blob/main/business-growth/channel-economics/SKILL.md"
+            },
+            {
+              "name": "churn-prevention",
+              "description": "SaaS churn reduction covering cancel flow design, dynamic save offers, exit survey architecture, dunning sequences, payment recovery, win-back campaigns, and churn impact modeling.",
+              "url": "https://github.com/borghei/Claude-Skills/blob/main/business-growth/churn-prevention/SKILL.md"
+            },
+            {
+              "name": "commercial-policy",
+              "description": "Commercial policy: the governance framework defining what terms sales can offer and what triggers approval. Use when authoring a policy charter, defining discount/payment/liability rules, auditing deals, or generating a regional policy.",
+              "url": "https://github.com/borghei/Claude-Skills/blob/main/business-growth/commercial-policy/SKILL.md"
+            },
+            {
+              "name": "competitive-teardown",
+              "description": "Systematic competitor analysis covering product teardowns, 12-dimension scoring rubric, feature comparison matrices, SWOT analysis, pricing model deconstruction, UX audits, and strategic action plans with stakeholder presentation templates.",
+              "url": "https://github.com/borghei/Claude-Skills/blob/main/business-growth/competitive-teardown/SKILL.md"
+            },
+            {
+              "name": "competitor-alternatives",
+              "description": "Create competitor comparison and alternative pages for SEO and sales enablement. Use when building alternative pages, vs pages, or competitor-vs-competitor pages, planning comparison content, or managing competitor data.",
+              "url": "https://github.com/borghei/Claude-Skills/blob/main/business-growth/competitor-alternatives/SKILL.md"
+            },
+            {
+              "name": "contract-and-proposal-writer",
+              "description": "Generate business documents — contracts, proposals, SOWs, NDAs, MSAs — with jurisdiction-aware clauses for US, EU, UK, and DACH. Use when starting client engagements, writing proposals, drafting agreements, or needing GDPR-compliant DPAs.",
+              "url": "https://github.com/borghei/Claude-Skills/blob/main/business-growth/contract-and-proposal-writer/SKILL.md"
+            },
+            {
+              "name": "customer-success-manager",
+              "description": "Monitors customer health, predicts churn risk, and identifies expansion opportunities using weighted scoring models for SaaS customer success",
+              "url": "https://github.com/borghei/Claude-Skills/blob/main/business-growth/customer-success-manager/SKILL.md"
+            },
+            {
+              "name": "deal-desk",
+              "description": "Deal desk: reviews, approves, and structures non-standard sales deals. Use when standing up a deal desk, building approval-threshold matrices, designing deal-review packets, routing deals, or auditing deals for compliance.",
+              "url": "https://github.com/borghei/Claude-Skills/blob/main/business-growth/deal-desk/SKILL.md"
+            },
+            {
+              "name": "form-cro",
+              "description": "Form optimization for lead capture, contact, demo request, application, and checkout forms. Covers field-cost analysis, multi-step form design, validation UX, mobile optimization, and A/B testing frameworks.",
+              "url": "https://github.com/borghei/Claude-Skills/blob/main/business-growth/form-cro/SKILL.md"
+            },
+            {
+              "name": "free-tool-strategy",
+              "description": "Free tool marketing strategy covering idea evaluation, tool design, lead capture architecture, SEO landing pages, launch playbook, and ROI measurement for calculators, generators, checkers, graders, and interactive tools.",
+              "url": "https://github.com/borghei/Claude-Skills/blob/main/business-growth/free-tool-strategy/SKILL.md"
+            },
+            {
+              "name": "offer-design",
+              "description": "Build an offer from the buyer's obstacles: component stack, value drivers, an affordable guarantee and honest urgency, scored before launch. Use when buyers say no, packaging bonuses, choosing a guarantee, or naming an offer.",
+              "url": "https://github.com/borghei/Claude-Skills/blob/main/business-growth/offer-design/SKILL.md"
+            },
+            {
+              "name": "onboarding-cro",
+              "description": "Post-signup user onboarding optimization covering activation metrics, time-to-value reduction, onboarding flow design, empty state optimization, multi-channel coordination, and stalled user recovery.",
+              "url": "https://github.com/borghei/Claude-Skills/blob/main/business-growth/onboarding-cro/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "Sushegaad/Claude-Skills-Governance-Risk-and-Compliance",
+          "url": "https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance",
+          "description": "Claude Skills for Governance, Risk, & Compliance (GRC): Expert-level compliance guidance for ISO 27001, SOC 2, FedRAMP, GDPR, HIPAA, NIST CSF, PCI DSS, EU AI Act, ISO 42001, ISO 27701, DORA, CSRD, India's DPDPA, CMMC 2.0, NIST AI Risk, SWIFT, CCPA/CPRA, and others. Benchmark 92% (with skills) vs 53% (without skills). Updated Monthly.",
+          "stars": 1128,
+          "updatedAt": "2026-11-15T23:14:04Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 36,
+          "skills": [
+            {
+              "name": "ccpa",
+              "description": "California Consumer Privacy Act (CCPA) and California Privacy Rights Act (CPRA) compliance advisor - business threshold analysis, consumer rights fulfillment (access, delete, correct, opt-out of sale/sharing, limit SPI, ADMT opt-out), privacy notice drafting, service provider vs. contractor vs. third-party classification, sensitive personal information (SPI) handling, data minimization, opt-out mechanisms (including GPC), cybersecurity audits and risk assessments (live since Jan 1, 2026), ADMT obligations (effective 2026, deadline Jan 1, 2027), CPPA enforcement (Disney $2.75M, PlayOn $1.1M, Fo",
+              "url": "https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance/blob/main/plugins/ccpa/skills/ccpa/SKILL.md"
+            },
+            {
+              "name": "cis-controls",
+              "description": "Expert CIS Controls v8 (CIS Top 18) advisor - implementation group scoping (IG1/IG2/IG3), control gap assessments, safeguard-level guidance, asset inventory, software inventory, data protection, secure configuration, account management, access control, continuous vulnerability management, audit log management, email and web browser protections, malware defenses, network infrastructure management, network monitoring and defense, application software security, incident response, penetration testing, and CIS Controls mapping to NIST CSF, ISO 27001, SOC 2, and CMMC. Use for any question about CIS ",
+              "url": "https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance/blob/main/plugins/cis-controls/skills/cis-controls/SKILL.md"
+            },
+            {
+              "name": "cmmc",
+              "description": "Expert CMMC 2.0 (Cybersecurity Maturity Model Certification) advisor for US defense contractors and subcontractors in the Defense Industrial Base (DIB). Use this skill whenever a user asks about CMMC 2.0, CMMC Level 1, Level 2, or Level 3, DoD cybersecurity compliance, NIST SP 800-171, CUI (Controlled Unclassified Information) protection, System Security Plan (SSP), Plan of Action & Milestones (POA&M), C3PAO assessments, DIBCAC audits, self-assessment, SPRS score, or any requirement under DFARS 252.204-7012 or 7021. Also trigger for: \"CMMC gap analysis\", \"CMMC readiness\", \"FCI protection\", \"CU",
+              "url": "https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance/blob/main/plugins/cmmc/skills/cmmc/SKILL.md"
+            },
+            {
+              "name": "csrd",
+              "description": "Expert CSRD (Corporate Sustainability Reporting Directive, EU 2022/2464) compliance advisor. Use this skill whenever a user asks about CSRD, European Sustainability Reporting Standards (ESRS), double materiality assessment, sustainability reporting obligations, ESG disclosure, CSRD scope and thresholds, value chain reporting, XBRL digital tagging, third-party assurance, CSRD gap assessments, CSRD implementation timelines, ESRS E1–E5 environmental standards, ESRS S1–S4 social standards, ESRS G1 governance, the 2026 Omnibus scope change (Directive (EU) 2026/470, 1,000+ employees) and revised/sim",
+              "url": "https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance/blob/main/plugins/csrd/skills/csrd/SKILL.md"
+            },
+            {
+              "name": "cyber-essentials",
+              "description": "Expert UK Cyber Essentials and Cyber Essentials Plus advisor - the NCSC-owned, IASME-delivered baseline certification. Covers the current Danzell question set (Requirements for IT Infrastructure v3.3, mandatory for assessment accounts from April 27, 2026) and the Willow transition, the five control themes (firewalls, secure configuration, security update management, user access control, malware protection), scoping rules for cloud services, BYOD and home working, the 14-day critical-update rule, mandatory MFA for cloud services and the new auto-fail questions, CE Plus technical audits, pricing",
+              "url": "https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance/blob/main/plugins/cyber-essentials/skills/cyber-essentials/SKILL.md"
+            },
+            {
+              "name": "dora",
+              "description": "Expert DORA (Regulation (EU) 2022/2554 - Digital Operational Resilience Act) compliance advisor for EU financial entities. Use this skill whenever a user asks about DORA compliance, ICT risk management frameworks, ICT incident classification or reporting, threat-led penetration testing (TLPT), ICT third-party risk management, Register of Information, contractual provisions with ICT providers, ICT concentration risk, oversight of critical ICT third-party service providers (CTPPs), or any DORA RTS/ITS obligation. Also trigger for: \"DORA gap analysis\", \"DORA readiness\", \"Art. 6 ICT risk framework",
+              "url": "https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance/blob/main/plugins/dora/skills/dora/SKILL.md"
+            },
+            {
+              "name": "dpdpa",
+              "description": "Expert India Digital Personal Data Protection Act, 2023 (DPDPA) compliance advisor. Use this skill whenever a user asks about the DPDPA, DPDP Act, DPDP Rules 2025, India data privacy law, Data Fiduciary obligations, Data Principal rights, Significant Data Fiduciary, Data Protection Board of India, consent under DPDPA, notice requirements, breach notification India, children's data India, cross-border data transfer India, India privacy compliance, DPDPA gap analysis, DPDPA vs GDPR, or any obligation under India's personal data protection framework. Also trigger for: \"Section 6 consent\", \"Sectio",
+              "url": "https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance/blob/main/plugins/dpdpa/skills/dpdpa/SKILL.md"
+            },
+            {
+              "name": "ear",
+              "description": "Export Administration Regulations (EAR, 15 CFR Parts 730-774) compliance advisor - ECCN classification across all 10 CCL categories and 5 product groups (A-E), EAR99 determination, jurisdiction analysis (EAR vs ITAR order of review), license requirement analysis via Country Chart, all license exceptions (LVS, GBS, SPP, TMP, RPL, GOV, TSU, ENC, TSR, APP, BAG, AVS, APR, STA), end-user/end-use controls (Entity List, Denied Persons List, Unverified List, MEU List), deemed export rules, Foreign Direct Product Rule (FDPR), de minimis thresholds, 10 General Prohibitions, SNAP-R license applications, ",
+              "url": "https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance/blob/main/plugins/ear/skills/ear/SKILL.md"
+            },
+            {
+              "name": "eu-ai-act",
+              "description": "EU AI Act (Regulation (EU) 2024/1689) compliance advisor - risk classification across all four tiers, all 9 prohibited practices (Art. 5, including the nudification/CSAM prohibition from Dec 2, 2026), all 8 Annex III high-risk use case areas, provider and deployer obligations (Arts. 9–17, 26), GPAI model obligations including the July 2025 Code of Practice (Arts. 51–55), conformity assessment and CE marking (Arts. 43–48), EU AI database registration, Art. 50 transparency (chatbots, synthetic media, AI-generated content), governance (AI Office, AI Board), penalties (Art. 99), confirmed phase-in",
+              "url": "https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance/blob/main/plugins/eu-ai-act/skills/eu-ai-act/SKILL.md"
+            },
+            {
+              "name": "eu-cra",
+              "description": "Expert EU Cyber Resilience Act (CRA) advisor for Regulation (EU) 2024/2847 - mandatory cybersecurity and vulnerability handling requirements for all products with digital elements (PDEs) sold in the EU. Use this skill for gap analysis, product classification (Default / Class I / Class II), conformity assessment route selection, CE marking, SBOM requirements, vulnerability and incident reporting to ENISA/CSIRTs, support period obligations, and manufacturer/importer/distributor duties. Trigger for EU CRA, Cyber Resilience Act, PDE compliance, Annex I requirements, SBOM EU, CE marking cybersecuri",
+              "url": "https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance/blob/main/plugins/eu-cra/skills/eu-cra/SKILL.md"
+            },
+            {
+              "name": "fedramp",
+              "description": "Expert guidance for FedRAMP certification and compliance under CR26 (FedRAMP Consolidated Rules for 2026). Use this skill whenever a user asks about FedRAMP authorization, ATO (Authority to Operate), cloud security for federal government, NIST SP 800-53 controls, CSP compliance, or any of the core FedRAMP document types: SSP, SAP, SAR, POA&M, CIS/CRM workbooks. Also trigger for questions about FedRAMP Certification Classes (A, B, C, D - new baseline labels: A = pilot/transitional, B = LI-SaaS/Low, C = Moderate, D = High, per NTC-0004), FedRAMP 20x (now the primary authorization pathway), CR26 ",
+              "url": "https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance/blob/main/plugins/fedramp/skills/fedramp/SKILL.md"
+            },
+            {
+              "name": "gdpr-compliance",
+              "description": "Expert GDPR compliance assistant covering all four core workflows: (1) auditing code and systems for GDPR violations, (2) drafting GDPR-compliant documents such as privacy policies, Data Processing Agreements (DPAs), and consent notices, (3) answering GDPR compliance questions with authoritative article citations, and (4) reviewing data flows and PII handling practices. Use this skill whenever the user mentions GDPR, data protection, privacy compliance, lawful basis, data subject rights, DPA, privacy notices, consent management, data breaches, DPIAs, controller/ processor relationships, cross-",
+              "url": "https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance/blob/main/plugins/gdpr-compliance/skills/gdpr-compliance/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "seo-skills/seo-audit-skill",
+          "url": "https://github.com/seo-skills/seo-audit-skill",
+          "description": "A comprehensive SEO audit command-line tool with 332 audit rules across 20 categories. Analyze any website for SEO best practices, Core Web Vitals, security headers, structured data, accessibility, and more.",
+          "stars": 1018,
+          "updatedAt": "2026-11-19T12:40:41Z",
+          "license": "MIT",
+          "marketplace": false,
+          "skillCount": 2,
+          "skills": [
+            {
+              "name": "seo-audit",
+              "description": "Run the SEOmator CLI on a site and score it against 398 rules across 20 categories (SEO, technical, content, security, JS rendering, AI readiness), with reports an LLM can act on. It can also diff two audits to show what a deploy changed. Reach for it to find out why a site underperforms in search, to review a site's health, or to check a release before and after.",
+              "url": "https://github.com/seo-skills/seo-audit-skill/blob/main/SKILL.md"
+            },
+            {
+              "name": "seo-audit",
+              "description": "Run the SEOmator CLI on a site and score it against 398 rules across 20 categories (SEO, technical, content, security, JS rendering, AI readiness), with reports an LLM can act on. It can also diff two audits to show what a deploy changed. Reach for it to find out why a site underperforms in search, to review a site's health, or to check a release before and after.",
+              "url": "https://github.com/seo-skills/seo-audit-skill/blob/main/skill/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "dagoSte/squadra",
+          "url": "https://github.com/dagoSte/squadra",
+          "description": "Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests, source-bound proofs and independent review. Built-in skills recall lessons, simplify code and forecast work. Track progress, decisions and evidence in a bilingual local dashboard, with MCP plugins. Browse skills and verified security audits.",
+          "stars": 945,
+          "updatedAt": "2026-11-29T12:52:57Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 2,
+          "skills": [
+            {
+              "name": "squadra",
+              "description": "Coordinates work entrusted to several Codex, Claude, Cursor or mixed windows, with tasks, acknowledgements, proofs, a non-author reviewer and a persistent registry. Includes squadra dash to view the activity and squadra selftest to test the protocol. Use when the owner asks for a squad (squadra), a coordinator/builders/reviewer, resuming a squad or its dashboard; it does not impose this scheme on ordinary changes in a single window.",
+              "url": "https://github.com/dagoSte/squadra/blob/main/SKILL.md"
+            },
+            {
+              "name": "migliora",
+              "description": "Improve a project's development workflow from observed failures, repeated work and avoidable waits. Apply scoped, verified remedies and useful project instructions, then automatically commit owned changes when the project's required checks and reviews are complete. Use after recurring development friction or when asked to improve the process; do not add rules without evidence.",
+              "url": "https://github.com/dagoSte/squadra/blob/main/migliora/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "Masriyan/Claude-Code-CyberSecurity-Skill",
+          "url": "https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill",
+          "description": "22 production-quality Claude Code Skills for cybersecurity professionals , covering offensive security, defensive operations, reverse engineering, threat hunting, threat intelligence, purple team / adversary emulation, CSOC automation, AI/LLM security, mobile, OT/ICS, GRC, software supply chain security, and more. ",
+          "stars": 621,
+          "updatedAt": "2026-12-01T15:33:33Z",
+          "license": null,
+          "marketplace": true,
+          "skillCount": 22,
+          "skills": [
+            {
+              "name": "01-recon-osint",
+              "description": "Passive and active reconnaissance, subdomain enumeration, DNS analysis,",
+              "url": "https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill/blob/main/skills/01-recon-osint/SKILL.md"
+            },
+            {
+              "name": "03-exploit-development",
+              "description": "Proof-of-concept development, payload crafting, shellcode analysis, and",
+              "url": "https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill/blob/main/skills/03-exploit-development/SKILL.md"
+            },
+            {
+              "name": "04-reverse-engineering",
+              "description": "Binary analysis, assembly interpretation, disassembly, decompilation,",
+              "url": "https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill/blob/main/skills/04-reverse-engineering/SKILL.md"
+            },
+            {
+              "name": "05-malware-analysis",
+              "description": "Static and dynamic malware analysis, YARA rule generation, sandbox configuration,",
+              "url": "https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill/blob/main/skills/05-malware-analysis/SKILL.md"
+            },
+            {
+              "name": "06-threat-hunting",
+              "description": "IOC extraction, threat intelligence correlation, MITRE ATT&CK mapping,",
+              "url": "https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill/blob/main/skills/06-threat-hunting/SKILL.md"
+            },
+            {
+              "name": "08-network-security",
+              "description": "Network traffic analysis, PCAP parsing, IDS/IPS rule creation, firewall",
+              "url": "https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill/blob/main/skills/08-network-security/SKILL.md"
+            },
+            {
+              "name": "10-cloud-security",
+              "description": "AWS/Azure/GCP security auditing, container and Kubernetes hardening,",
+              "url": "https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill/blob/main/skills/10-cloud-security/SKILL.md"
+            },
+            {
+              "name": "11-csoc-automation",
+              "description": "SOC alert triage, incident playbook automation, escalation workflows,",
+              "url": "https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill/blob/main/skills/11-csoc-automation/SKILL.md"
+            },
+            {
+              "name": "12-log-analysis",
+              "description": "Security log parsing, anomaly detection, SIEM query building, Sigma rule",
+              "url": "https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill/blob/main/skills/12-log-analysis/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "mhfed/vn-law-check",
+          "url": "https://github.com/mhfed/vn-law-check",
+          "description": "Audit pháp lý website theo luật Việt Nam (BVDLCN 91/2025, TMĐT 122/2025, ANM 116/2025, AI 134/2025) cho Claude Code, Cursor, Copilot, Windsurf, Cline",
+          "stars": 518,
+          "updatedAt": "2026-11-25T04:21:25Z",
+          "license": null,
+          "marketplace": true,
+          "skillCount": 2,
+          "skills": [
+            {
+              "name": "vn-law-check",
+              "description": "Rà soát/audit một website hoặc mobile app theo pháp luật Việt Nam về bảo vệ dữ liệu cá nhân, thương mại điện tử, an ninh mạng, bảo vệ người tiêu dùng, quảng cáo trực tuyến, giao dịch điện tử và minh bạch AI. Dùng khi người dùng yêu cầu audit/kiểm tra/rà soát pháp lý website theo luật VN, hỏi về tuân thủ NĐ 356/2025, Luật Bảo vệ dữ liệu cá nhân, Luật Thương mại điện tử 2025, hoặc cần checklist compliance cho site Việt Nam. Cũng dùng khi người dùng muốn soạn chính sách bảo mật/chính sách bảo vệ dữ liệu cá nhân, form đồng ý, banner cookie đúng luật VN cho dự án. Also use for English requests: Vie",
+              "url": "https://github.com/mhfed/vn-law-check/blob/main/plugins/vn-law-check/skills/vn-law-check/SKILL.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "order": 3,
+      "label": "Design",
+      "total": 1494,
+      "repos": [
+        {
+          "repo": "alchaincyf/huashu-design",
+          "url": "https://github.com/alchaincyf/huashu-design",
+          "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
+          "stars": 31509,
+          "updatedAt": "2026-11-23T06:13:20Z",
+          "license": "MIT",
+          "marketplace": false,
+          "skillCount": 1,
+          "skills": [
+            {
+              "name": "huashu-design",
+              "description": "花叔Design——用HTML做高保真原型、幻灯片、动画、可视化与专家评审。任何新设计100%先出三个方向初稿给用户选（指定风格/品牌也不豁免），选定后才执行。触发词：做原型、App原型、微信小程序、App Store宣传图/商店截图、PPT、幻灯片、动画、设计风格、评审、做个HTML页面、UI mockup、导出MP4/GIF、做个好看的。生产级Web App/需后端的系统不适用。",
+              "url": "https://github.com/alchaincyf/huashu-design/blob/master/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "Vincentwei1021/video-shotcraft",
+          "url": "https://github.com/Vincentwei1021/video-shotcraft",
+          "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
+          "stars": 24250,
+          "updatedAt": "2026-12-02T08:39:53Z",
+          "license": "Apache-2.0",
+          "marketplace": false,
+          "skillCount": 1,
+          "skills": [
+            {
+              "name": "video-shotcraft",
+              "description": "Create cinematic product videos from frontend projects or webpages with Remotion, real page captures, shot cards, the Ink Press template, beat sync and sound design. Use for full product promos, reproducing Ink Press, single shot-card effects, or finding, adding, replacing and aligning sound effects in an existing product video or shot, including candidate-only SFX searches. 用真实页面、镜头卡与 Ink Press 模板制作产品宣传片；用户要求用 video-shotcraft 做视频、复刻模板、制作单镜头，或给已完成的产品片/镜头找音效候选、加音效、换音效、对齐声音时使用。",
+              "url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "kaankiziltug/logo-design-skill",
+          "url": "https://github.com/kaankiziltug/logo-design-skill",
+          "description": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
+          "stars": 8368,
+          "updatedAt": "2026-11-13T16:32:36Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 1,
+          "skills": [
+            {
+              "name": "logo-design",
+              "description": "Professional logo and brand-mark design, from brief to production files. Guides discovery and the design brief, concept generation, choosing a mark type (wordmark, monogram, letterform, pictorial, abstract, emblem, mascot, combination), building clean geometric SVG logos, optical refinement, colour and typography, testing (16 px, one-colour, reversed, shelf test), client presentation, delivery variants and brand guidelines. Includes a searchable library of 1,400+ real-world SVG logos classified by type, technique, geometry and industry, plus scripts that audit SVGs and generate test sheets, pr",
+              "url": "https://github.com/kaankiziltug/logo-design-skill/blob/main/skills/logo-design/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "scenario-labs/skills",
+          "url": "https://github.com/scenario-labs/skills",
+          "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+          "stars": 4512,
+          "updatedAt": "2026-12-02T18:19:55Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 192,
+          "skills": [
+            {
+              "name": "pr-handle-comments",
+              "description": "Handle review comments received on GitHub for the current branch's PR or a given PR number or URL, by triaging each unresolved thread, fixing what is warranted, pushing, and replying in each thread, when asked to address, fix or answer PR comments. Works in any Scenario repository.",
+              "url": "https://github.com/scenario-labs/skills/blob/main/.agents/skills/pr-handle-comments/SKILL.md"
+            },
+            {
+              "name": "pr-squash-message",
+              "description": "Generate one short Conventional Commits squash message describing only the net diff between the PR's base and head, set its header as the PR title, validate it with the repository's commitlint and both copy its description to the clipboard and display it, when asked for a squash message. Works in any Scenario repository, whatever its default branch.",
+              "url": "https://github.com/scenario-labs/skills/blob/main/.agents/skills/pr-squash-message/SKILL.md"
+            },
+            {
+              "name": "pr-summary",
+              "description": "Refresh the current pull request description from its net changes, following the repository's PR template, when asked to update or write the PR summary. Works in any Scenario repository, whatever its default branch.",
+              "url": "https://github.com/scenario-labs/skills/blob/main/.agents/skills/pr-summary/SKILL.md"
+            },
+            {
+              "name": "skill-creator",
+              "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+              "url": "https://github.com/scenario-labs/skills/blob/main/.agents/skills/skill-creator/SKILL.md"
+            },
+            {
+              "name": "Skill Development",
+              "description": "This skill should be used when the user wants to \"create a skill\", \"add a skill to plugin\", \"write a new skill\", \"improve skill description\", \"organize skill content\", or needs guidance on skill structure, progressive disclosure, or skill development best practices for Claude Code plugins.",
+              "url": "https://github.com/scenario-labs/skills/blob/main/.agents/skills/skill-development/SKILL.md"
+            },
+            {
+              "name": "skills-pr-handle",
+              "description": "Use when explicitly asked to handle a pull request in the Scenario skills repository, including review comments, script tests and dependency pins, and skill validation.",
+              "url": "https://github.com/scenario-labs/skills/blob/main/.agents/skills/skills-pr-handle/SKILL.md"
+            },
+            {
+              "name": "skills-validate",
+              "description": "Use when explicitly asked to run a live or plan-only application test for a published Scenario skill.",
+              "url": "https://github.com/scenario-labs/skills/blob/main/.agents/skills/skills-validate/SKILL.md"
+            },
+            {
+              "name": "scenario-3dsmax-animation-rigging",
+              "description": "Use when animating or rigging in 3ds Max: keyframes by script, tangents, Curve Editor, camera walkthrough on a path, choppy or jerky camera, LookAt or Path constraint flips, part spins or flips when linked, Reset XForm before linking, bones and IK solvers, mechanical rig with pistons that come apart, excavator or linkage, collision between moving parts, Skin modifier, voxel or heat map weights, bad deformation at shoulders or fingers, skin transfer to a new rig, CAT or Biped, Morpher lip sync, wire parameters and custom attributes, Reaction Manager, animation layers, mocap cleanup, foot slidin",
+              "url": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-animation-rigging/SKILL.md"
+            },
+            {
+              "name": "scenario-3dsmax-archviz",
+              "description": "Use when producing an architectural visualization in 3ds Max from an architect's model to delivered stills or animation: exterior or interior renders, a Revit, SketchUp or DWG model to turn into marketing images, camera angles and composition, two-point perspective, \\\"my render looks fake\\\" or \\\"looks CG\\\", a client brief or revision round, material or season variants, scattering trees and grass with Forest Pack, RailClone or Chaos Scatter, lawns, entourage from Chaos Cosmos, people with Anima, matching a drone photo for an aerial, a walkthrough or Chaos Vantage animation, render time per fram",
+              "url": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-archviz/SKILL.md"
+            },
+            {
+              "name": "scenario-3dsmax-expert",
+              "description": "Use when an agent must drive, inspect or change Autodesk 3ds Max (2027.3) through a script, the Autodesk 3ds Max MCP server, a community MCP bridge or 3dsmaxbatch, or when a 3ds Max request spans several domains and needs routing. Triggers: connect to 3ds Max, MCP server not working, Safe MAXScript refused a command, blocked dotNetObject, run a script in the open scene, batch convert max files, headless render, check my scene, audit the scene, what changed, capture the viewport, render test views, the script did nothing, the viewport did not update, a dialog blocks the render, 3ds Max crashed,",
+              "url": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-expert/SKILL.md"
+            },
+            {
+              "name": "scenario-3dsmax-fx",
+              "description": "Use when doing FX or simulation in 3ds Max: tyFlow destruction, breaking a wall, fracture by impact, Voronoi debris, PhysX rigid bodies and glue binds, cloth drape on a bed or chair, cloth reveal, tearing, particles on a surface, scatter by texture, digging dirt or pouring sand, fire and smoke with tyFlow ZENITH or Inferno, tyCache or Alembic caches, rendering particles or volumes in Arnold or V-Ray, Hair and Fur that does not render, MassFX quick drops, or Phoenix questions. Also when a sim explodes, the wall falls on its own, debris looks like glass, cloth passes through the collider, the vo",
+              "url": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-fx/SKILL.md"
+            },
+            {
+              "name": "scenario-3dsmax-game-assets",
+              "description": "Use when a 3ds Max model must become a game or real-time engine asset: high to low or mid-poly hard-surface props, smoothing groups, hard edges, weighted normals, chamfer or Smart Bevel shading, LOD chains, UCX collision, sockets, pivots, scale and axis, modular kits on a grid, vertex color masks, mesh cleanup, or turning a scan, CAD or generated GLB into an engine asset. Also when users say FBX comes in at the wrong scale in Unreal, rotated -90 in Unity, faceted or black shading in the engine, normal map shows seams on hard edges, collision does not work, LODs pop, export to Unreal, Unity, Da",
+              "url": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-game-assets/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "oil-oil/oil-ui",
+          "url": "https://github.com/oil-oil/oil-ui",
+          "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
+          "stars": 4201,
+          "updatedAt": "2026-11-30T03:27:15Z",
+          "license": "MIT",
+          "marketplace": false,
+          "skillCount": 2,
+          "skills": [
+            {
+              "name": "oil-ui",
+              "description": "UI/UX design skill for Claude Code, Cursor, Codex & AI coding agents: design, refine, and review frontend interfaces for websites, apps, dashboards, and components with visual direction exploration, 3-direction side-by-side HTML comparison on request, DESIGN.md conflict checks, and real-browser screenshot & lightweight UX review. Defers to oil-ui-pro when installed. 设计、改进和评审网站、App、后台与组件的界面：探索设计方向、按需生成多风格同屏对比页、排查设计规范（DESIGN.md）冲突，并基于真实截图打磨视觉层级；按请求交付对比页、设计说明、设计稿或可运行界面。只负责设计判断，不用于纯业务逻辑、接口构建、无界面变化的代码整理，或改法已完全明确的日常修改（如改文案、调数量、删指定元素、复用现有样式，哪怕带有“优化”字样）。已安装 oil-ui-pro 时交给 oil-ui-pro。",
+              "url": "https://github.com/oil-oil/oil-ui/blob/main/SKILL.md"
+            },
+            {
+              "name": "oil-motion-effect",
+              "description": "设计、实现和优化网页与 App 的界面动效：按下与开关反馈、状态切换、弹层与页面转场、一镜到底、首屏出场、列表增删、数字变化、滚动与指针编排；先改掉廉价默认写法，再用脚本体检并逐帧截图看手感。用户要求优化网站或 App 的动画与动效体验、加转场、提升手感、排查动效廉价或卡顿时使用；不用于静态排版（交给 Oil UI）或需 AI 生成视频的动画。",
+              "url": "https://github.com/oil-oil/oil-ui/blob/main/skills/oil-motion-effect/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "plugin87/ux-ui-agent-skills",
+          "url": "https://github.com/plugin87/ux-ui-agent-skills",
+          "description": "Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skills, any-framework code, and 52 gates that fail the build instead of taking the agent's word for it.",
+          "stars": 3269,
+          "updatedAt": "2026-11-18T07:37:51Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 26,
+          "skills": [
+            {
+              "name": "a11y-audit",
+              "description": "Audit a UI or design against WCAG 2.2 AA/AAA and ARIA patterns, returning criterion-referenced findings with severity and specific fixes. Use when the user wants an accessibility check, contrast verification, keyboard/screen-reader review, or wants to confirm a component meets POUR.",
+              "url": "https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/a11y-audit/SKILL.md"
+            },
+            {
+              "name": "apply-aesthetic",
+              "description": "Apply a visual direction, an archetype (high-end agency, editorial minimal, brutalist, soft-SaaS, dark-tech) or one of 2,144 named design systems (apple, linear-app, stripe, vercel, notion, material, shadcn, spotify, tesla…), by resolving it into the token system. Use when the user wants a specific look/vibe/brand feel, or asks to make a design feel premium/expensive/non-generic.",
+              "url": "https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/apply-aesthetic/SKILL.md"
+            },
+            {
+              "name": "brandkit",
+              "description": "Generate a complete, accessible brand design system from a brief, as primitive → semantic → component DTCG tokens (color, type, spacing, radius, shadow, motion), light + dark, plus a single theme.css, verified for WCAG. Use when the user wants a from-scratch brand/design foundation, a new palette + type system, or a themeable token kit for a product.",
+              "url": "https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/brandkit/SKILL.md"
+            },
+            {
+              "name": "critique",
+              "description": "Adversarial design critique of the current work. Render it, look at it, and argue for rejection. Run after the gates are green, never instead of them.",
+              "url": "https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/critique/SKILL.md"
+            },
+            {
+              "name": "data-dashboard",
+              "description": "Build a dense, data-heavy screen - an analytics console or a trading terminal - with real charts drawn from tokens: candlestick, volume, depth, stacked area, waterfall, scatter, correlation matrix, donut, gauge, sparklines, heatmaps and order books. Use when the request is a dashboard, terminal, monitoring view, data console, or any screen whose job is to show many numbers at once. Covers the layout sequence, the SVG geometry, the accessibility contract per chart type, and the contrast traps that only appear in dark mode.",
+              "url": "https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/data-dashboard/SKILL.md"
+            },
+            {
+              "name": "design-code",
+              "description": "Generate production-ready, accessible, token-driven component code for ANY framework (React+Tailwind, Next.js, SwiftUI, Vue, Svelte, Angular, Solid, Web Components/Lit, React Native, Flutter, Jetpack Compose, vanilla CSS, or CSS-in-JS). Use when the user wants working UI code for a component or screen in a specific stack.",
+              "url": "https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-code/SKILL.md"
+            },
+            {
+              "name": "design-component",
+              "description": "Design a UI component spec to the house quality bar (anatomy, variants, sizes, the 8 states, token mapping, and accessibility). Use when the user wants to design or document a component (button, input, tabs, toast, combobox, date picker, modal, etc.) at the spec level before or alongside code. For generating framework code, use design-code.",
+              "url": "https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-component/SKILL.md"
+            },
+            {
+              "name": "design-doctrine",
+              "description": "The house rules for ANY design or UI work - the verification protocol (run the gate, never claim a number), the absolute no-emoji rule, token by intent, one shared theme, the eight states, one thing leads, and output completeness. Load this FIRST whenever building, reviewing, or theming a screen, component, or token set. Installed as a plugin, this skill carries what CLAUDE.md carries in the repo.",
+              "url": "https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-doctrine/SKILL.md"
+            },
+            {
+              "name": "design-qa",
+              "description": "Set up or run design QA gates for token + hardcoded-value lint, automated a11y (axe), contrast, visual regression across variants/states/themes/RTL, and the manual a11y checklist. Use when the user wants CI quality gates, to prevent design regressions, or to QA a component/screen before shipping.",
+              "url": "https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-qa/SKILL.md"
+            },
+            {
+              "name": "design-review",
+              "description": "Review or audit a design/UI across 6 weighted dimensions with Nielsen's 10 heuristics and a prioritized findings table. Use when the user wants a design critique, quality score, heuristic evaluation, or audit of an existing screen, page, or product before/after build.",
+              "url": "https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-review/SKILL.md"
+            },
+            {
+              "name": "design-screen",
+              "description": "Design or build a page, screen, landing page, website, app or UI from a request - the whole job, end to end. Use this for \"design a landing page\", \"build a settings screen\", \"make me a website\", \"design the onboarding\", \"ออกแบบหน้าเว็บ\", \"ทำหน้า landing\", \"ออกแบบ UI\", \"ทำแอป\". It runs the pipeline no single skill covers: the house doctrine, a written Brief Inference so the result is not the statistical mean, a committed visual direction, tokens, build, the objective gates, then an adversarial critic. Hands off to data-dashboard for dense data screens, redesign for existing UI, and image-to-cod",
+              "url": "https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-screen/SKILL.md"
+            },
+            {
+              "name": "design-tokens",
+              "description": "Generate, extend, or audit design tokens in DTCG format with the 3-tier architecture (primitive → semantic → component). Use when the user wants a color palette, type scale, spacing/shadow/radius/motion tokens, multi-brand theming, or wants to validate token files. Covers colors, typography, spacing, shadows, borders, breakpoints, motion, gradients, opacity, blur, sizing, states, theming.",
+              "url": "https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/design-tokens/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "caru-ini/stack-diagram",
+          "url": "https://github.com/caru-ini/stack-diagram",
+          "description": "Agent skill: describe your stack in a sentence, get an architecture diagram with official logos",
+          "stars": 3084,
+          "updatedAt": "2026-11-24T05:26:39Z",
+          "license": "MIT",
+          "marketplace": false,
+          "skillCount": 1,
+          "skills": [
+            {
+              "name": "stack-diagram",
+              "description": "Create cloud-architecture-style diagrams of tech stacks, system architectures, infra layouts, and service topologies — with real brand logos, grouped containers, and clean orthogonal arrows — delivered as self-contained HTML, a PNG image, a React/TSX component, or a live artifact. Use this skill whenever the user asks for an architecture / system / stack / infra diagram, a tech-stack overview, a service topology, a cloud-vendor-style diagram, or wants tech logos arranged into a picture of how their services connect — in any language, even if they don't name an output format, and even if the to",
+              "url": "https://github.com/caru-ini/stack-diagram/blob/main/skills/stack-diagram/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "erkamyaman/unslop-anything",
+          "url": "https://github.com/erkamyaman/unslop-anything",
+          "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+          "stars": 2341,
+          "updatedAt": "2026-12-02T13:54:03Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 1,
+          "skills": [
+            {
+              "name": "unslop-anything",
+              "description": "Find and fix AI-generated, vibe-coded, or template-looking UI and UX in mobile apps, web apps, and websites. Mobile - SwiftUI, UIKit, Jetpack Compose, React Native, Expo, Flutter, Ionic, Capacitor, Angular Native, NativeScript. Web - React, Next.js, Vue, Nuxt, Svelte, Astro, Angular, plain HTML and CSS, Tailwind. Use when an app or site looks generic or AI-made, a mobile app feels like a website in a phone, or when asked to review, audit, critique, polish, unslop, or make screens feel native or designed. Commands - review, treat, style, scan, chart, follow-up. Styles - material-you, ios-native",
+              "url": "https://github.com/erkamyaman/unslop-anything/blob/main/skills/unslop-anything/SKILL.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "order": 4,
+      "label": "Marketing",
+      "total": 1233,
+      "repos": [
+        {
+          "repo": "coreyhaines31/marketingskills",
+          "url": "https://github.com/coreyhaines31/marketingskills",
+          "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+          "stars": 63993,
+          "updatedAt": "2026-12-01T19:23:51Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 53,
+          "skills": [
+            {
+              "name": "ab-testing",
+              "description": "When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this worth testing at all: sample size, duration, significance, hypotheses, and experiment backlogs. For tracking setup, see analytics. For page-level conversion fixes, see cro.",
+              "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ab-testing/SKILL.md"
+            },
+            {
+              "name": "ad-creative",
+              "description": "When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Google, Meta, LinkedIn, and TikTok, fresh angles when creative fatigues. Test hypotheses name the metric, comparison, and expected direction. No AI tells like 'it's not X, it's Y'. For campaign strategy, see ads. For landing pages, see copywriting.",
+              "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ad-creative/SKILL.md"
+            },
+            {
+              "name": "ads",
+              "description": "When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel or budget split, why CPA rose, kill or keep a campaign. End with facts, hypotheses, and missing data; label unavailable inputs MISSING instead of estimating. For ad copy, see ad-creative. For pixels and CAPI, see conversion-tracking. For landing pages, see cro.",
+              "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ads/SKILL.md"
+            },
+            {
+              "name": "ai-seo",
+              "description": "When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks why AI cites a competitor, which content gets cited, or whether llms.txt or a page format is worth it: AEO, GEO, AI visibility, agent-readable sites. For technical and on-page SEO, see seo-audit. For structured data, see schema.",
+              "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ai-seo/SKILL.md"
+            },
+            {
+              "name": "analytics",
+              "description": "When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track, or how to name events: tracking plans, GA4, GTM, Mixpanel, PostHog, UTMs. Rate metrics divide matching closed windows, never full-period spend by partial-period results. For conversions in ad platforms, see conversion-tracking. For attribution or platforms that over-claim, see attribution. For tests, see ab-testing.",
+              "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/analytics/SKILL.md"
+            },
+            {
+              "name": "aso",
+              "description": "When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why downloads are low: subtitle, description, ratings, and comparing listings with competitors.",
+              "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/aso/SKILL.md"
+            },
+            {
+              "name": "attribution",
+              "description": "When the user wants to work out which marketing drives revenue, or asks whether a channel is really working, which numbers to trust, or how to credit podcasts and dark social: attribution models, platforms that over-claim, MMM, incrementality and holdout tests, self-reported attribution. For tracking and UTMs, see analytics. For pixels and CAPI, see conversion-tracking. For CRM revenue, see revops. For AI search blind spots, see ai-seo.",
+              "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/attribution/SKILL.md"
+            },
+            {
+              "name": "churn-prevention",
+              "description": "When the user wants to reduce churn, or asks why customers cancel, whether to offer a discount or pause: cancellation flows, exit surveys, save offers, dunning and failed-payment recovery. For win-back emails, see emails. For in-app upgrade screens, see paywalls.",
+              "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/churn-prevention/SKILL.md"
+            },
+            {
+              "name": "co-marketing",
+              "description": "When the user wants co-marketing partners or joint campaigns, or asks whether a partner fits, a size mismatch matters, or how to split work and leads: integration partners, cross-promotion, co-branded content, joint webinars. For referral programs, see referrals. For launch partnerships, see launch. For running the event, see events.",
+              "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/co-marketing/SKILL.md"
+            },
+            {
+              "name": "cold-email",
+              "description": "When the user wants to write or run B2B cold outbound, or asks whether an opener, reason to reach out, or email works or why nobody replies: cold emails, follow-ups, sending domains, deliverability, LinkedIn, cadences. Send from secondary domains, verify lists first, turn off open tracking, stop every channel when a prospect replies. No AI tells like 'it's not X, it's Y'. For the list, see prospecting. For lifecycle email, see emails. For call scripts, see sales-enablement.",
+              "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/cold-email/SKILL.md"
+            },
+            {
+              "name": "community-marketing",
+              "description": "When the user wants to build or grow an online community, or asks whether a community is worth it, where to host it, or why members stay quiet: Discord, Slack, forums, participation, community-led growth, advocates. For referral programs, see referrals. For creator partnerships, see influencer-marketing.",
+              "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/community-marketing/SKILL.md"
+            },
+            {
+              "name": "competitor-profiling",
+              "description": "When the user wants to research competitors into dated profiles, or asks what a rival charges, claims, or is doing, or whether a conclusion about them is fair: positioning, pricing, features, reviews, SEO, observed facts kept apart from inference. For comparison pages, see competitors. For battle cards, see sales-enablement. For accounts you sell to, see prospecting. For how a competitor grew, see reverse-engineer-marketing.",
+              "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/competitor-profiling/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+          "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills",
+          "description": "Free SEO MCP server + open-source SEO and GEO skills for Claude: keyword research, rank tracking, audits, backlinks, AI visibility on your real GSC/GA4/ads data. claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp",
+          "stars": 10783,
+          "updatedAt": "2026-10-27T08:57:55Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 8,
+          "skills": [
+            {
+              "name": "ai-visibility",
+              "description": "Measure real AI-engine visibility — traffic from ChatGPT, Perplexity, Claude, Gemini and which pages they cite — from actual GA4 referral data, not prompt sampling. Use when asked \"AI visibility\", \"GEO/AEO check\", \"do LLMs cite us\", \"traffic from ChatGPT\", or \"how do we show up in AI search\".",
+              "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills/blob/main/skills/ai-visibility/SKILL.md"
+            },
+            {
+              "name": "backlink-check",
+              "description": "Backlink profile for any domain — referring domains, authority, anchors, new/lost links, and a side-by-side vs a competitor. Use when asked \"check my backlinks\", \"backlink profile of X\", \"who links to them\", or \"link gap vs competitor\".",
+              "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills/blob/main/skills/backlink-check/SKILL.md"
+            },
+            {
+              "name": "competitor-gap",
+              "description": "Find keywords a competitor ranks for that the user's site doesn't — the content gap, prioritized by volume and winnability. Use when asked \"what does competitor.com rank for\", \"keyword gap vs X\", \"steal competitor keywords\", or \"why do they outrank us\".",
+              "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills/blob/main/skills/competitor-gap/SKILL.md"
+            },
+            {
+              "name": "keyword-research",
+              "description": "Keyword research from a seed topic — ideas, real Google volume/CPC, intent, difficulty, clustered into a plan. Use when asked to \"find keywords\", \"keyword research for X\", \"what should I rank for\", or \"build a keyword plan\".",
+              "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills/blob/main/skills/keyword-research/SKILL.md"
+            },
+            {
+              "name": "seo-audit",
+              "description": "Full SEO audit of a site from its real Search Console + GA4 data — indexation health, CTR anomalies, decaying pages, striking-distance keywords, quick wins. Use when asked to \"audit my site\", \"SEO audit\", \"why is my organic traffic down\", or \"SEO health check\".",
+              "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills/blob/main/skills/seo-audit/SKILL.md"
+            },
+            {
+              "name": "seo-vs-ads",
+              "description": "Find money leaking between search ads and SEO — queries you pay for while already ranking organically, and paid queries with no organic coverage. Use when asked \"am I paying for clicks I'd get free\", \"brand bidding waste\", \"SEO vs ads overlap\", or \"cut wasted ad spend with SEO\".",
+              "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills/blob/main/skills/seo-vs-ads/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "irinabuht12-oss/marketing-skills",
+          "url": "https://github.com/irinabuht12-oss/marketing-skills",
+          "description": "Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp",
+          "stars": 8572,
+          "updatedAt": "2026-10-27T08:57:53Z",
+          "license": null,
+          "marketplace": true,
+          "skillCount": 49,
+          "skills": [
+            {
+              "name": "ab-test-analyzer",
+              "description": "Statistical significance calculator for A/B test results with sample size requirements, segment breakdowns, and hypothesis generation. Use when feeding test results, checking statistical significance, calculating sample sizes, analyzing experiment outcomes, or generating next test ideas based on results. Platform: Google and Meta.",
+              "url": "https://github.com/irinabuht12-oss/marketing-skills/blob/main/skills/ab-test-analyzer/SKILL.md"
+            },
+            {
+              "name": "ab-test-setup-and-analysis",
+              "description": "Designs statistically valid split tests for ads, audiences, landing pages, or bid strategies. Calculates required sample sizes before you start, monitors results during the test, and calls winners when statistical significance is actually reached — not when you feel like one is winning. Platform: Google and Meta.",
+              "url": "https://github.com/irinabuht12-oss/marketing-skills/blob/main/skills/ab-test-setup-and-analysis/SKILL.md"
+            },
+            {
+              "name": "account-structure-review",
+              "description": "Evaluates your campaign and ad set structure against your actual goals and budget. Flags over-segmentation that fragments your data, under-segmentation that hides performance differences, budget allocation issues, and consolidation opportunities that would improve algorithmic delivery and your ability to optimize. Platform: Google and Meta.",
+              "url": "https://github.com/irinabuht12-oss/marketing-skills/blob/main/skills/account-structure-review/SKILL.md"
+            },
+            {
+              "name": "ad-copy-variant-generator",
+              "description": "Analyzes your top performing ads, identifies what's working in the hooks, CTAs, messaging angles, and formats, then generates new variants that follow the same winning patterns while introducing enough variation to test meaningfully. Platform: Google and Meta.",
+              "url": "https://github.com/irinabuht12-oss/marketing-skills/blob/main/skills/ad-copy-variant-generator/SKILL.md"
+            },
+            {
+              "name": "ad-extension-audit",
+              "description": "Reviews all your Google Ads extensions — sitelinks, callouts, structured snippets, call extensions, image extensions, price extensions — across every campaign. Flags what's missing, what's underperforming, what's outdated, and writes replacements based on your best performing ads and landing pages. Platform: Google.",
+              "url": "https://github.com/irinabuht12-oss/marketing-skills/blob/main/skills/ad-extension-audit/SKILL.md"
+            },
+            {
+              "name": "ad-spend-allocator",
+              "description": "Multi-channel budget optimization using MER, marginal ROAS, and diminishing returns analysis. Use when pasting multi-channel spend and results data, requesting reallocation recommendations, analyzing budget shift priorities, or optimizing marketing efficiency across Google, Meta, TikTok, and other channels. Platform: Google and Meta.",
+              "url": "https://github.com/irinabuht12-oss/marketing-skills/blob/main/skills/ad-spend-allocator/SKILL.md"
+            },
+            {
+              "name": "ai-visibility-audit",
+              "description": "Audit how visible your brand is inside AI answers (ChatGPT, Claude, Gemini, Perplexity, AI Overviews). Claude builds a prompt panel for your category, scores where you show up vs competitors, and turns the gaps into a prioritized fix list. Platform: AI visibility.",
+              "url": "https://github.com/irinabuht12-oss/marketing-skills/blob/main/skills/ai-visibility-audit/SKILL.md"
+            },
+            {
+              "name": "anomaly-detection",
+              "description": "Catches unusual performance changes across your accounts — CPC spikes, CVR drops, spend surges, impression collapses, CTR shifts — and flags them with context about what likely changed. The goal is to catch problems in hours instead of discovering them days later during a routine check. Platform: Google and Meta.",
+              "url": "https://github.com/irinabuht12-oss/marketing-skills/blob/main/skills/anomaly-detection/SKILL.md"
+            },
+            {
+              "name": "attribution-model-comparison",
+              "description": "Runs your conversion data through different attribution models side by side — last click, first click, linear, time decay, position based, and data-driven. Shows you how credit shifts between campaigns depending on the model so you can make better budget decisions instead of over-investing in last-touch campaigns. Platform: Google and Meta.",
+              "url": "https://github.com/irinabuht12-oss/marketing-skills/blob/main/skills/attribution-model-comparison/SKILL.md"
+            },
+            {
+              "name": "audience-overlap-analysis",
+              "description": "Compares your Meta ad sets and identifies where audiences overlap significantly, causing your ads to compete against each other in the same auctions. Tells you exactly which ad sets are cannibalizing each other and how much it's costing you in inflated CPMs. Platform: Meta.",
+              "url": "https://github.com/irinabuht12-oss/marketing-skills/blob/main/skills/audience-overlap-analysis/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "Jakeschincariol/founder-skill",
+          "url": "https://github.com/Jakeschincariol/founder-skill",
+          "description": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents. Free, MIT.",
+          "stars": 5751,
+          "updatedAt": "2026-10-07T01:07:17Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 11,
+          "skills": [
+            {
+              "name": "founder-board",
+              "description": "Your board of directors. Puts a business idea in front of a three-member board, each a sub-agent reading the idea through one published framework: the Offers lens (from Alex Hormozi's $100M Offers), the Monopoly lens (from Peter Thiel's Zero to One) and the Product lens (from Walter Isaacson's biography of Steve Jobs). Each member scores the idea, names the risks that would kill it and votes fund, fund with conditions, or pass. Use when the user says \"test my business idea\", \"would this work\", \"pressure-test this\", \"what would a board say\", \"is this a good business\", or starts the founder pack",
+              "url": "https://github.com/Jakeschincariol/founder-skill/blob/main/skills/founder-board/SKILL.md"
+            },
+            {
+              "name": "founder-brand",
+              "description": "Your brand designer. Names the business (with the trademark, domain and handle checks to run before falling in love with a name), writes the voice, a one-line promise and a tagline, and briefs the look: colours, type, logo and the first things a customer sees, so they match the positioning the marketing director chose. Use when the user says \"name my business\", \"brand this\", \"logo\", \"brand identity\", \"what should it look like\", \"tagline\", or \"brand voice\".",
+              "url": "https://github.com/Jakeschincariol/founder-skill/blob/main/skills/founder-brand/SKILL.md"
+            },
+            {
+              "name": "founder-cfo",
+              "description": "Your CFO. Builds the unit economics of a business before money is spent: what one unit earns after its direct costs, the real profit margin at the planned volume, the break-even point in units a day, year 1 month by month, the cash needed before it pays for itself, how long the startup spend takes to earn back, and what happens if the price drops, sales come in low or costs rise. Every number traces to an input the user can check. Use when the user says \"find the profit margins\", \"do the numbers\", \"is this profitable\", \"break-even\", \"unit economics\", \"how much do I need to start\", or \"run the ",
+              "url": "https://github.com/Jakeschincariol/founder-skill/blob/main/skills/founder-cfo/SKILL.md"
+            },
+            {
+              "name": "founder-competitors",
+              "description": "Maps every competitor and the gap they leave. Finds the direct competitors, indirect ones and the substitutes a buyer would use instead, from public sources only, and records what each sells, at what price, how they position themselves and what their customers complain about in public reviews, every fact with a link. Ends with a positioning map and the gap the new business can own. Use when the user says \"who are my competitors\", \"is this market crowded\", \"what else is out there\", \"competitor analysis\", \"find the gap\", or \"who am I up against\".",
+              "url": "https://github.com/Jakeschincariol/founder-skill/blob/main/skills/founder-competitors/SKILL.md"
+            },
+            {
+              "name": "founder-consumer",
+              "description": "The consumer panel. Spins up a swarm of buyer sub-agents (default 100, --quick for 20) trained on the user's target customer, each with a different income, age, buying behaviour and objection, shows every one the same pitch, and runs the business through 100 buyer scenarios to see who buys, who doesn't, and why. Tallies the answers into buy rates by segment, the reasons people pass in their own words, what would flip a no, and price answers for founder-pricing. Use when the user says \"would people buy this\", \"test it on customers\", \"run the consumer panel\", \"simulate buyers\", \"who is my custom",
+              "url": "https://github.com/Jakeschincariol/founder-skill/blob/main/skills/founder-consumer/SKILL.md"
+            },
+            {
+              "name": "founder-launch",
+              "description": "Your launch lead. Builds a dated, step-by-step launch plan: a cheap real-world test first (a waitlist, a pre-sale or a pop-up with a real price, so real buyers confirm what the simulated panel said), then the countdown to opening day with owners and deadlines, the launch-day run sheet, and the first 30 days of what to measure and what to change. Use when the user says \"how do I launch\", \"launch plan\", \"when can I open\", \"launch checklist\", \"go live\", or \"soft open\".",
+              "url": "https://github.com/Jakeschincariol/founder-skill/blob/main/skills/founder-launch/SKILL.md"
+            },
+            {
+              "name": "founder-marketing",
+              "description": "Your marketing director. Turns the buyer panel and the competitor map into positioning, the channels the target customer actually uses, a 30-day launch campaign with dated posts and ads, the first ten hooks, a budget split and the numbers to watch. Every message answers an objection real or simulated buyers raised. Use when the user says \"how do I market this\", \"marketing plan\", \"launch campaign\", \"how do I get customers\", \"where do I advertise\", \"write my ads\", or \"positioning\".",
+              "url": "https://github.com/Jakeschincariol/founder-skill/blob/main/skills/founder-marketing/SKILL.md"
+            },
+            {
+              "name": "founder-offer",
+              "description": "Builds an offer too good to refuse. Lists every problem the buyer hits on the way to the result they want, turns each into a solution, trims to what is cheap to deliver and valuable to the buyer, and stacks it with honest bonuses, a guarantee the CFO can afford, real urgency and a clear name. Scores it on the value equation (outcome, likelihood, time, effort) and re-tests it on a quick buyer panel. Use when the user says \"make my offer better\", \"why won't people buy\", \"what should I include\", \"guarantee\", \"bonuses\", \"grand slam offer\", or after the panel shows people passing.",
+              "url": "https://github.com/Jakeschincariol/founder-skill/blob/main/skills/founder-offer/SKILL.md"
+            },
+            {
+              "name": "founder-ops",
+              "description": "Your operations manager. Works out how the business actually runs on day one: suppliers and what they cost, who works when, the step-by-step routines for opening, serving or shipping and closing, the tools to run it, the licences and permits to check, and a risk register with what to do when each thing goes wrong. Feeds real costs back to the CFO. Use when the user says \"how do I run this\", \"operations\", \"suppliers\", \"staffing\", \"SOPs\", \"what do I need to open\", \"permits\", or \"day one\".",
+              "url": "https://github.com/Jakeschincariol/founder-skill/blob/main/skills/founder-ops/SKILL.md"
+            },
+            {
+              "name": "founder-plan",
+              "description": "Your business planner. Compiles everything the other founder skills wrote (the board's verdict, the competitors, the buyer panel, pricing, the offer, the CFO's numbers, marketing, brand, operations and the launch plan) into one business plan with a verdict at the top that is computed from the numbers, never written by hand: Profitable, Not yet (with the failing numbers) or Incomplete. Adds an executive summary and a one-page version for a partner, lender or investor. Use when the user says \"write my business plan\", \"put it all together\", \"is it profitable\", \"give me the plan\", or at the end of",
+              "url": "https://github.com/Jakeschincariol/founder-skill/blob/main/skills/founder-plan/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "nowork-studio/notfair-plugin",
+          "url": "https://github.com/nowork-studio/notfair-plugin",
+          "description": "Open-source SEO, GEO, and marketing skills for AI agents.",
+          "stars": 4361,
+          "updatedAt": "2026-12-01T18:31:56Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 46,
+          "skills": [
+            {
+              "name": "backlink-audit",
+              "description": "Backlink / off-page SEO audit. Works WITHOUT a paid tool by default — it uses the Google Search Console Links report (your top linking sites, most-linked pages, and anchor text) plus any backlink export the user provides (Ahrefs / Semrush / Majestic / DataForSEO CSV). Analyzes referring-domain profile, anchor-text distribution (over-optimized / spammy patterns), most-linked pages vs. money pages (internal-linking opportunity), toxic/spam link signals, and link-building priorities. Use this skill when the user asks about backlinks, link building, off-page SEO, referring domains, anchor text, to",
+              "url": "https://github.com/nowork-studio/notfair-plugin/blob/main/skills/backlink-audit/SKILL.md"
+            },
+            {
+              "name": "broken-link-checker",
+              "description": "Inspect public page links or a supplied crawl report for confirmed broken links and redirect issues. Report source URLs, evidence, and coverage limits; no crawler is bundled. Use for broken-link checks, 404 diagnosis, link audits, or website health reviews.",
+              "url": "https://github.com/nowork-studio/notfair-plugin/blob/main/skills/broken-link-checker/SKILL.md"
+            },
+            {
+              "name": "competitor-pages",
+              "description": "Competitor page gap analysis — take a query you want to win and the pages currently outranking you, and produce a concrete brief on what to add or change to compete. Compares content depth and coverage (subtopics they cover that you don't), structure (headings, format, tables, media), search-intent match, E-E-A-T signals, schema/rich-result eligibility, internal linking, and on-page optimization — across your page vs. the top-ranking competitors. Use this skill whenever the user wants to know why a competitor outranks them on a specific query, what a top-ranking page does better, a content-gap",
+              "url": "https://github.com/nowork-studio/notfair-plugin/blob/main/skills/competitor-pages/SKILL.md"
+            },
+            {
+              "name": "content-planner",
+              "description": "Build a dated editorial calendar from connected or supplied Search Console data. Prioritize striking-distance queries, content gaps, CTR refreshes, and cannibalization issues. Return Markdown and optional JSON without a local viewer or automatic publishing. Use for content planning, editorial calendars, or choosing what to write next.",
+              "url": "https://github.com/nowork-studio/notfair-plugin/blob/main/skills/content-planner/SKILL.md"
+            },
+            {
+              "name": "content-writer",
+              "description": "Write SEO-optimized blog posts, landing pages, and content improvements following Google's E-E-A-T and Helpful Content guidelines. Handles new content creation from a keyword or topic, and improving existing pages. Use when asked to \"write a blog post\", \"create a landing page\", \"improve this page\", \"write content about X\", \"content for keyword X\", \"draft an article\", \"blog post about\", \"landing page for\", \"service page\", \"product page copy\", \"rewrite this page\", \"make this page rank better\", \"content brief\", \"how-to guide\", \"listicle\", or any content creation or improvement task for a website.",
+              "url": "https://github.com/nowork-studio/notfair-plugin/blob/main/skills/content-writer/SKILL.md"
+            },
+            {
+              "name": "ecommerce-seo",
+              "description": "E-commerce SEO audit for online stores (WooCommerce, Shopify, Magento, custom). Covers category / product listing pages (PLP), product detail pages (PDP), faceted navigation and its crawl-budget and duplicate-content traps, pagination, canonicals for variants and filters, out-of-stock / discontinued products, internal linking and breadcrumbs, and Product / Offer / Review / AggregateRating / BreadcrumbList structured data. Use whenever the user runs an online store and asks about product or category page SEO, filter URLs being indexed, product rich results, or thin/duplicate product pages. Trig",
+              "url": "https://github.com/nowork-studio/notfair-plugin/blob/main/skills/ecommerce-seo/SKILL.md"
+            },
+            {
+              "name": "geo-optimizer",
+              "description": "Audit, improve, and measure visibility in AI search answers from ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews. Use for GEO, AEO, LLM SEO, AI citation and search crawler audits, AI visibility strategy, buyer-question baselines, brand mentions and fact checks in AI answers, or analysis of supplied Bing AI Performance and Search Console Generative AI reports.",
+              "url": "https://github.com/nowork-studio/notfair-plugin/blob/main/skills/geo-optimizer/SKILL.md"
+            },
+            {
+              "name": "gohighlevel",
+              "description": "Operate connected GoHighLevel CRM accounts through the NotFair MCP. Use for GoHighLevel, HighLevel, GHL contacts, conversations, opportunities, calendars, pipelines, tags, tasks, forms, invoices, products, or approved CRM changes.",
+              "url": "https://github.com/nowork-studio/notfair-plugin/blob/main/skills/gohighlevel/SKILL.md"
+            },
+            {
+              "name": "google-ads-assets",
+              "description": "Plan, validate, and safely publish Google Ads assets, including sitelinks, callouts, structured snippets, image assets, and Performance Max asset briefs. Use when asked for Google Ads assets, ad extensions, sitelinks, callouts, snippets, image assets, Performance Max assets, PMax creative, or an asset audit.",
+              "url": "https://github.com/nowork-studio/notfair-plugin/blob/main/skills/google-ads-assets/SKILL.md"
+            },
+            {
+              "name": "google-ads-audit",
+              "description": "Google Ads account audit and business context setup. Use for account-health audits and business-context setup. Trigger on \"audit my ads\", \"ads audit\", \"set up my ads\", \"onboard\", \"account overview\", \"how's my account\", \"ads health check\", \"what should I fix in my ads\", or when the user is new to NotFair and hasn't run an audit before.",
+              "url": "https://github.com/nowork-studio/notfair-plugin/blob/main/skills/google-ads-audit/SKILL.md"
+            },
+            {
+              "name": "google-ads-copy",
+              "description": "Generate and A/B test Google Ads copy. Use when asked to write ad copy, headlines, descriptions, create ad variants, test ad messaging, improve CTR, or generate RSA (Responsive Search Ad) components. Trigger on \"ad copy\", \"write ads\", \"headlines\", \"descriptions\", \"RSA\", \"responsive search ad\", \"ad text\", \"ad creative\", \"improve CTR\", \"ad A/B test\", \"ad variants\", \"write me an ad\", \"ad variation experiment\", or when the user wants to improve click-through rate on existing ads.",
+              "url": "https://github.com/nowork-studio/notfair-plugin/blob/main/skills/google-ads-copy/SKILL.md"
+            },
+            {
+              "name": "google-ads-landing",
+              "description": "Score and diagnose Google Ads landing pages. Use when asked to audit a landing page, check landing page quality, diagnose high-CTR but low-conversion-rate ad groups, improve Quality Score's Landing Page Experience component, or compare an ad group's messaging against its landing page. Trigger on \"landing page audit\", \"landing page score\", \"landing page quality\", \"why is my conversion rate low\", \"LPX\", \"landing page experience\", \"ad to page match\", or when `/google-ads-audit` surfaces a high-CTR / low-CVR ad group.",
+              "url": "https://github.com/nowork-studio/notfair-plugin/blob/main/skills/google-ads-landing/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "wondelai/skills",
+          "url": "https://github.com/wondelai/skills",
+          "description": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
+          "stars": 2845,
+          "updatedAt": "2026-11-30T18:38:27Z",
+          "license": "MIT",
+          "marketplace": true,
+          "skillCount": 199,
+          "skills": [
+            {
+              "name": "37signals-way",
+              "description": "Build lean, opinionated products using the 37signals philosophy from \"Getting Real\", \"Rework\", and \"Shape Up\". Use when the user mentions \"Getting Real\", \"Rework\", \"Shape Up\", \"37signals\", \"Basecamp method\", \"six-week cycles\", \"fixed time variable scope\", \"appetite vs estimates\", \"betting table\", \"breadboarding\", \"fat marker sketch\", \"build less\", \"underdo the competition\", \"opinionated software\", \"we have too many meetings\", \"how do we ship faster\", or \"stop overbuilding\". Also trigger when cutting scope to ship sooner, running a small team, or avoiding long-term roadmaps. Covers shaping, bet",
+              "url": "https://github.com/wondelai/skills/blob/main/37signals-way/SKILL.md"
+            },
+            {
+              "name": "architecture-optimization",
+              "description": "Guided journey from a working codebase grown slow and tangled to one measurably fast, cleanly bounded, and readable. Orchestrates eight skills phase by phase - working-with-legacy-code, clean-architecture, software-design-philosophy, refactoring-patterns, system-design, ddia-systems, release-it, pragmatic-programmer - every phase carries its method inline so it runs standalone, asking the user questions at every decision point and recording results in the project docs/ folder (PERFORMANCE.md, ARCHITECTURE.md, ARCHITECTURE-OPTIMIZATION-PLAN.md) so the journey resumes across sessions. Use when t",
+              "url": "https://github.com/wondelai/skills/blob/main/architecture-optimization/SKILL.md"
+            },
+            {
+              "name": "blue-ocean-strategy",
+              "description": "Create uncontested market space using value innovation instead of competing head-to-head. Use when the user mentions \"blue ocean\", \"red ocean\", \"strategy canvas\", \"ERRC framework\", \"value innovation\", \"non-customers\", \"buyer utility map\", \"the market is too crowded\", \"how do we stand out\", or \"escape the price war\". Also trigger when exploring a new market category, or finding underserved or non-customers. Covers the Four Actions Framework, Six Paths, buyer utility map, and value-cost trade-offs. For real strategy formulation and bad-strategy detection, see good-strategy-bad-strategy. For tech",
+              "url": "https://github.com/wondelai/skills/blob/main/blue-ocean-strategy/SKILL.md"
+            },
+            {
+              "name": "clean-architecture",
+              "description": "Structure software around the Dependency Rule: source code dependencies point inward from frameworks to use cases to entities. Use when the user mentions \"architecture layers\", \"dependency rule\", \"ports and adapters (hexagonal)\", \"onion architecture\", \"screaming architecture\", \"where should business logic go\", \"decouple from the database\", \"swap the framework without a rewrite\", or \"keep business rules independent\". Also trigger when deciding which layer code belongs in, isolating core logic from infrastructure, defining module boundaries, or debating whether the framework should call your cod",
+              "url": "https://github.com/wondelai/skills/blob/main/clean-architecture/SKILL.md"
+            },
+            {
+              "name": "clean-code",
+              "description": "Write readable, maintainable code through disciplined naming, small functions, and clean error handling. Use when the user mentions \"clean up this code\", \"this function is too long\", \"code smells\", \"naming conventions\", \"boy scout rule\", \"single responsibility\", or \"unit test quality\". Also trigger when reviewing a pull request for readability, untangling a messy function, debating comment styles, or improving error-handling patterns. Covers SRP, comment discipline, formatting, and unit testing. For refactoring techniques, see refactoring-patterns. For architecture and dependency rules, see cl",
+              "url": "https://github.com/wondelai/skills/blob/main/clean-code/SKILL.md"
+            },
+            {
+              "name": "cold-start-problem",
+              "description": "Start and scale networked products using Andrew Chen''s \"The Cold Start Problem\" framework for network effects. Use when the user mentions \"network effects\", \"chicken and egg\", \"cold start\", \"two-sided marketplace\", \"atomic network\", \"hard side\", \"liquidity\", \"critical mass\", \"invite-only launch\", \"how do I get my first users\", or \"the marketplace has no buyers or sellers\". Also trigger when launching a marketplace, social, or collaboration product that is worthless without other users, deciding launch sequencing and seeding tactics, or diagnosing stalled network growth at scale. Covers the fi",
+              "url": "https://github.com/wondelai/skills/blob/main/cold-start-problem/SKILL.md"
+            },
+            {
+              "name": "contagious",
+              "description": "Engineer word-of-mouth and virality using the STEPPS framework (Social Currency, Triggers, Emotion, Public, Practical Value, Stories). Use when the user mentions \"go viral\", \"word of mouth\", \"shareable content\", \"social currency\", \"why people share\", \"referral program\", \"nobody is sharing it\", or \"make this spread\". Also trigger when designing shareable features, crafting social campaigns, or building products that spread through peer recommendation. Covers environmental triggers and high-arousal emotional content. For sticky messaging, see made-to-stick. For persuasion tactics, see influence-",
+              "url": "https://github.com/wondelai/skills/blob/main/contagious/SKILL.md"
+            },
+            {
+              "name": "continuous-discovery",
+              "description": "Build a weekly cadence of customer touchpoints using Opportunity Solution Trees, assumption mapping, and interview snapshots. Use when the user mentions \"continuous discovery\", \"opportunity solution tree\", \"weekly interviews\", \"assumption testing\", \"discovery habits\", \"product trio\", \"outcome-based roadmap\", \"how do I talk to customers regularly\", \"we keep building things nobody uses\", or \"connect research to the roadmap\". Also trigger when setting up regular customer feedback loops, prioritizing which experiments to run, or tying discovery insights to delivery work. Covers experience mapping,",
+              "url": "https://github.com/wondelai/skills/blob/main/continuous-discovery/SKILL.md"
+            },
+            {
+              "name": "conversion-optimization",
+              "description": "Guided journey from a leaking conversion flow - landing page, signup, checkout, or in-app onboarding - to a measured, tested funnel. Orchestrates six skills phase by phase - lean-analytics, cro-methodology, storybrand-messaging, hundred-million-offers, influence-psychology, design-everyday-things - each phase carries its full method inline so it runs standalone, asking the user questions at every decision point and recording results in the project docs/ folder (FUNNEL.md, METRICS.md, EXPERIMENTS.md, CONVERSION-OPTIMIZATION-PLAN.md) so the journey resumes across sessions. Use when the user want",
+              "url": "https://github.com/wondelai/skills/blob/main/conversion-optimization/SKILL.md"
+            },
+            {
+              "name": "create-app",
+              "description": "Guided journey from a raw app idea to a validated, cleanly architected first version that ships on a sustainable cadence. Orchestrates ten skills phase by phase - lean-startup, design-sprint, clean-architecture, domain-driven-design, clean-code, pragmatic-programmer, system-design, ios-hig-design, 37signals-way, software-design-philosophy - asking the user questions at every decision point and recording results in the project docs/ folder (PRODUCT.md, ARCHITECTURE.md, EXPERIMENTS.md, CREATE-APP-PLAN.md) so the journey resumes across sessions. Use when the user wants to build a new app, validat",
+              "url": "https://github.com/wondelai/skills/blob/main/create-app/SKILL.md"
+            },
+            {
+              "name": "create-business",
+              "description": "Guided journey from raw idea to a validated, positioned, priced business with a chosen beachhead. Orchestrates ten skills phase by phase - jobs-to-be-done, mom-test, design-sprint, lean-startup, good-strategy-bad-strategy, blue-ocean-strategy, obviously-awesome, hundred-million-offers, monetizing-innovation, crossing-the-chasm - asking the user questions at every decision point and recording results in the project docs/ folder (CUSTOMER.md, POSITIONING.md, OFFER.md, CREATE-BUSINESS-PLAN.md) so the journey resumes across sessions. Use when the user wants to start a new business, validate a star",
+              "url": "https://github.com/wondelai/skills/blob/main/create-business/SKILL.md"
+            },
+            {
+              "name": "create-website",
+              "description": "Guided journey from a blank page to a live, high-converting website, built message-first, then design, then conversion. Orchestrates ten skills phase by phase - one-page-marketing, storybrand-messaging, made-to-stick, top-design, web-typography, refactoring-ui, ux-heuristics, cro-methodology, scorecard-marketing, steve-jobs-design-review - asking the user questions at every decision point and recording results in the project docs/ folder (POSITIONING.md, WEBSITE.md, CREATE-WEBSITE-PLAN.md) so the journey resumes across sessions. Use when the user wants to build a new website or landing page fr",
+              "url": "https://github.com/wondelai/skills/blob/main/create-website/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "Mahanaicoach/google-maps-scraper-kit",
+          "url": "https://github.com/Mahanaicoach/google-maps-scraper-kit",
+          "description": "Free, open-source Google Maps scraper for lead generation. Extract business emails, phone numbers, websites, ratings and social links (Instagram, Facebook, LinkedIn, TikTok, YouTube, X) to CSV. No API key, runs locally. 2,068 leads in 19 min from one home IP. Flags who already pays for Meta or Google ads.",
+          "stars": 2702,
+          "updatedAt": "2026-11-30T17:40:23Z",
+          "license": "AGPL-3.0",
+          "marketplace": false,
+          "skillCount": 1,
+          "skills": [
+            {
+              "name": "google-maps-scraper",
+              "description": "Google Maps scraper for lead generation. Turns a business type and a place into a clean CSV of local businesses by driving the kit's own Google Maps engine, running locally (with Python and a headless Chrome, or in Docker) as a REST API on localhost:8080. Returns 8 lead fields by default (name, phone, email, website, category, address, rating and review count), plus social profiles by default (Instagram, Facebook, LinkedIn, TikTok, YouTube, X; `--no-socials` skips them), row filters such as businesses without a website, or all 36 raw fields. The agent reports the row counts and the file path a",
+              "url": "https://github.com/Mahanaicoach/google-maps-scraper-kit/blob/master/.claude/skills/google-maps-scraper/SKILL.md"
+            }
+          ]
+        },
+        {
+          "repo": "Illyism/seo-skills",
+          "url": "https://github.com/Illyism/seo-skills",
+          "description": "30 open-source SEO skills (SKILL.md) for Claude Code, Cursor, Codex & AI agents: technical SEO roasts, Ahrefs & DataForSEO SERP workflows, first-hand proof KBs, backlinks & GEO.",
+          "stars": 2288,
+          "updatedAt": "2026-12-01T14:04:40Z",
+          "license": "MIT",
+          "marketplace": false,
+          "skillCount": 32,
+          "skills": [
+            {
+              "name": "intro",
+              "description": "Write short, Semrush-style blog post intros with journey teasers, practical relevance, and reader intent matching. Use when the user asks for /intro, a blog intro, opening paragraph, article lead, listicle intro, or hook copy for a post.",
+              "url": "https://github.com/Illyism/seo-skills/blob/main/content/intro/SKILL.md"
+            },
+            {
+              "name": "scribiz",
+              "description": "Get the transcript, on-screen text, summary, and chapters of any video or audio with Scribiz. Use when the user wants to transcribe a YouTube, TikTok, Instagram, podcast, or local media file, generate SRT or VTT subtitles, summarize a video, ask questions about a video, or turn a video into a blog post, show notes, or social posts.",
+              "url": "https://github.com/Illyism/seo-skills/blob/main/content/scribiz/SKILL.md"
+            },
+            {
+              "name": "seo-blog-images",
+              "description": "Plan, generate, compress, verify, and wire high-CTR cover images and inline proof visuals into blog posts (MDX, Astro, Next.js, Hugo, HTML) with strict image SEO checks. Use when adding a blog cover or OG image, generating inline visuals without dark icon-box AI slop, capturing real product screenshots or data charts, or auditing image alt text, filenames, and Core Web Vitals attributes.",
+              "url": "https://github.com/Illyism/seo-skills/blob/main/content/seo-blog-images/SKILL.md"
+            },
+            {
+              "name": "unslop-seo",
+              "description": "Run an in-place editorial de-slopping and structural Answer-Engine (GEO / LLM citation) HTML pass across MDX blog posts, landing pages, and documentation. Use when cleaning up AI-generated drafts, grounding vague marketing copy in real codebase facts, optimizing headings and opening paragraphs for ChatGPT and Perplexity citations, or removing AI tells like em dashes and puffery.",
+              "url": "https://github.com/Illyism/seo-skills/blob/main/content/unslop-seo/SKILL.md"
+            },
+            {
+              "name": "youtube-seo",
+              "description": "Turns a product demo, tutorial, or audit recording into 2 YouTube title options, a Key Moments description with `00:00` chapters phrased as searchable sub-steps, a matching X and LinkedIn launch post, and a `VideoObject` JSON-LD embed on the matching blog post, all written to the user's repo. Use when the user uploads or links a video, asks for YouTube titles, descriptions, chapters, or timestamps, wants a video to rank on Google or show in AI Overviews, or wants to embed a video on a blog post for SEO.",
+              "url": "https://github.com/Illyism/seo-skills/blob/main/content/youtube-seo/SKILL.md"
+            },
+            {
+              "name": "blitz-copy",
+              "description": "Writes high-converting landing pages, hero headlines, cold outreach emails, social hooks, video intros, and SERP titles using the Hook, Spike, and Payoff copywriting system. Use when rewriting flat marketing copy that explains instead of sells, or when the user mentions \"blitz copy\", \"dopamine copywriting\", or conversion hooks.",
+              "url": "https://github.com/Illyism/seo-skills/blob/main/copywriting/blitz-copy/SKILL.md"
+            },
+            {
+              "name": "understand-customers",
+              "description": "Builds a buyer-psychology research brief covering customer pains, switching triggers, objections, inner monologue, and verbatim phrasing before writing a word of copy. Use when researching an ICP before landing page or ad copy, or when the user mentions \"understand customers\", \"empathy engine\", or \"customer pain points\".",
+              "url": "https://github.com/Illyism/seo-skills/blob/main/copywriting/understand-customers/SKILL.md"
+            },
+            {
+              "name": "customer-journey",
+              "description": "Map how customers discover, evaluate, and choose a product across Google, AI chatbots (ChatGPT, Claude, Perplexity), and social platforms, using the 5-stage awareness journey. Use when the user asks about search intent, AI SEO prompts, discoverability, buyer journeys, awareness stages, or what content to create for a brand, website, or keyword list.",
+              "url": "https://github.com/Illyism/seo-skills/blob/main/marketing/customer-journey/SKILL.md"
+            },
+            {
+              "name": "diff-marketing",
+              "description": "Generate customer-focused marketing content from recent git changes, commits, merged pull requests, and shipped features. Use when the user invokes /diff-marketing or /marketing, or asks for blog posts, tweets, changelogs, or emails about what shipped.",
+              "url": "https://github.com/Illyism/seo-skills/blob/main/marketing/diff-marketing/SKILL.md"
+            },
+            {
+              "name": "parasite-and-pr",
+              "description": "Generate a ready-to-publish third-party syndication bundle (`marketing/distribution/<slug>/`) with a privacy-audited wire press release, a canonicalized Dev.to/Hashnode teardown, and an AI-crawler-optimized LinkedIn/parasite article. Use when distributing launch announcements, original data benchmarks, or \"Best [Category] (2026)\" and \"[Competitor] Alternatives\" articles across high-DR platforms and press-release wires to win fast Google rankings and ChatGPT/Perplexity citations.",
+              "url": "https://github.com/Illyism/seo-skills/blob/main/marketing/parasite-and-pr/SKILL.md"
+            },
+            {
+              "name": "ahrefs-research",
+              "description": "Pulls Ahrefs data through the official MCP server or API v3 and ships a competitor gap Kanban with scaffolded pages, a clean link-replication CSV, Reddit-mined page specs, and exact link-insertion target URLs. Use when the user asks for competitor research, content gaps, top pages, backlink audits, 'is this DR real', Reddit topic mining, or picking a page on a prospect site for a link insertion.",
+              "url": "https://github.com/Illyism/seo-skills/blob/main/seo/ahrefs-research/SKILL.md"
+            },
+            {
+              "name": "ai-seo-report",
+              "description": "Write the AI SEO Tracker report brief from live MCP data. Use when the user wants a TL;DR of AI search visibility, a weekly recap, or the same brief as the in-app Report page. Trigger on \"tldr the report\", \"AI SEO brief\", \"why am I missing in ChatGPT\", or fetch https://aiseotracker.com/ai-seo-report/SKILL.md.",
+              "url": "https://github.com/Illyism/seo-skills/blob/main/seo/ai-seo-report/SKILL.md"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
