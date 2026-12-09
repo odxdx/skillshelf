@@ -1,12 +1,36 @@
 import { useEffect, useMemo, useState } from 'react'
 import { fetchedAt, installCommand, rank, skills, source, type Skill } from './match'
 import { Explorer } from './Explorer'
+import { Guide } from './guide/Guide'
 import { Logo } from './Logo'
+import { omarSays } from './livingPortrait'
+import { Signature, type SignatureLines } from './Signature'
+import './signature.css'
 import { useCopy } from './useCopy'
 
 type Tab = 'find' | 'github' | 'build'
 const TABS: Tab[] = ['find', 'github', 'build']
 const tabFromHash = (): Tab => (TABS.find((t) => `#${t}` === location.hash) ?? 'find')
+/** What Omar says in the corner. He wears the librarian look here: tweed, a cream knit and round glasses. */
+const OMAR: SignatureLines = {
+  greet: 'Hi, I’m Omar. I built Skillshelf. Say what you want Claude to do and it finds the skill for it.',
+  idle: [
+    'Stuck? Click one of the example jobs under the search box.',
+    'No skill for your job? The Write your own tab turns your description into a SKILL.md.',
+    'Browse GitHub sorts community skills by stars. Read one before you install it.',
+  ],
+  about: [
+    'Skillshelf ranks the public Claude skills against your words, then hands you the install command.',
+    'The GitHub tab lists community skill repos by topic, with a short brief of every skill inside.',
+    'It is a static site: the skill lists are fetched at build time, so searching never waits on a server.',
+  ],
+}
+const TAB_NOTES: Record<Tab, string> = {
+  find: 'Back to the official skills. Describe the job in plain words.',
+  github: 'Community repos, most stars first. Pick a topic up top.',
+  build: 'Describe the job and I’ll draft the SKILL.md. The preview updates as you type.',
+}
+
 const IDEAS = ['make a slide deck from my notes', 'fill in a PDF form', 'build a landing page that looks designed', 'test my web app in a browser', 'write an MCP server', 'an Excel budget with formulas']
 
 
@@ -17,6 +41,10 @@ export default function App() {
   useEffect(() => {
     history.replaceState(null, "", `${location.pathname}${location.search}#${tab}`)
   }, [tab])
+  const pick = (t: Tab) => {
+    if (t !== tab) omarSays(TAB_NOTES[t])
+    setTab(t)
+  }
 
   return (
     <div className="page">
@@ -28,13 +56,13 @@ export default function App() {
           </span>
         </a>
         <nav className="tabs" role="tablist" aria-label="Tools">
-          <button role="tab" aria-selected={tab === 'find'} onClick={() => setTab('find')}>
+          <button role="tab" aria-selected={tab === 'find'} onClick={() => pick('find')}>
             Official skills
           </button>
-          <button role="tab" aria-selected={tab === 'github'} onClick={() => setTab('github')}>
+          <button role="tab" aria-selected={tab === 'github'} onClick={() => pick('github')}>
             Browse GitHub
           </button>
-          <button role="tab" aria-selected={tab === 'build'} onClick={() => setTab('build')}>
+          <button role="tab" aria-selected={tab === 'build'} onClick={() => pick('build')}>
             Write your own
           </button>
         </nav>
@@ -46,7 +74,7 @@ export default function App() {
         <Finder
           onBuild={(desc) => {
             setDraftDescription(desc)
-            setTab('build')
+            pick('build')
           }}
         />
       ) : (
@@ -64,15 +92,22 @@ export default function App() {
         </p>
         <p>
           Built by{' '}
-          <a href="https://omar-waleed-beta.vercel.app" target="_blank" rel="noreferrer">
+          <a href="https://github.com/odxdx" target="_blank" rel="noreferrer">
             Omar Waleed
           </a>
           .{' '}
           <a href="https://github.com/odxdx/skillshelf" target="_blank" rel="noreferrer">
             Source code
-          </a>
+          </a>{' '}
+          (MIT). Dewey, the bookcase in the corner, is built in code with{' '}
+          <a href="https://threejs.org" target="_blank" rel="noreferrer">
+            three.js
+          </a>{' '}
+          (MIT): no third-party model.
         </p>
       </footer>
+      <Signature lines={OMAR} profile="https://github.com/odxdx" />
+      <Guide />
     </div>
   )
 }

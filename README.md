@@ -28,6 +28,12 @@ Find the right Claude skill: search the official skills by describing the job, b
 - Checks the rules of the format as you type: lowercase hyphenated name up to 64 characters, description up to 1024 characters
 - Live `SKILL.md` preview, copy or download
 
+**Dewey, the guide**
+- A small walking bookcase in the bottom-left corner that follows the pointer, blinks, and hands you a book when clicked
+- Short lines in English and Egyptian Arabic (`src/guide/lines.ts`)
+- No voice: soft wood-block knocks made with Web Audio, silent until you interact, with a mute button
+- The 3D loads only once the page is idle, and holds still with `prefers-reduced-motion`
+
 ## Where the data comes from
 
 `scripts/fetch-skills.mjs` runs before every build (`npm run build` triggers it through `prebuild`). It reads the public [anthropics/skills](https://github.com/anthropics/skills) repository through the GitHub API, parses each `SKILL.md` front matter, maps skills to plugins with the repo's `.claude-plugin/marketplace.json`, and writes `src/skills.json`. If GitHub can't be reached, the committed JSON is used, so builds never break because of the network.
@@ -42,6 +48,7 @@ Not affiliated with Anthropic.
 
 - React 19 + TypeScript, Vite
 - Node script for build-time data
+- three.js for the guide, built from primitives in code
 - No backend, no API keys
 
 ## Run it locally
@@ -59,6 +66,14 @@ npm run build
 ## Environment variables
 
 - `GITHUB_TOKEN` (optional): raises GitHub's API limit when refreshing the GitHub data at build time.
+
+## Credits
+
+Dewey is modelled in code from three.js primitives (`src/guide/dewey3d.ts`): no third-party model, texture or sound files. [three.js](https://threejs.org) is MIT licensed.
+
+## License
+
+[MIT](LICENSE) © Omar Waleed
 
 ---
 

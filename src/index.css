@@ -677,3 +677,20 @@ mark {
     animation: none !important;
   }
 }
+
+/* Omar's signature in the corner: an amber card to match the shelf */
+.sig {
+  --sig-card: #b9791a;
+  --sig-card-2: #f2b84b;
+  --sig-ring: #0f1115;
+  --sig-paper: var(--panel-2);
+  --sig-ink: var(--text);
+  --sig-accent: var(--amber);
+  --sig-accent-ink: var(--amber-ink);
+}
+.sig-bubble {
+  border-color: var(--line);
+}
+.sig-bubble::after {
+  border-color: var(--line);
+}

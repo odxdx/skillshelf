@@ -1,6 +1,6 @@
 {
   "source": "anthropics/skills",
-  "fetchedAt": "2026-12-02T19:11:20.046Z",
+  "fetchedAt": "2026-12-09T11:28:36.783Z",
   "skills": [
     {
       "id": "academy-guide",
@@ -49,8 +49,8 @@
       "license": "Complete terms in LICENSE.txt",
       "plugin": "claude-api",
       "url": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
-      "lines": 636,
-      "files": 137
+      "lines": 641,
+      "files": 143
     },
     {
       "id": "discernment-nudge",
